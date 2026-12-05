@@ -1,0 +1,2025 @@
+{
+ "generated_at": "2026-12-05T20:19:10.547030+00:00",
+ "events": [
+  {
+   "id": "f5faeffaa889",
+   "type": "power",
+   "severity": 3,
+   "place": "Ciechanów",
+   "powiat": "ciechanowski",
+   "powiat_slug": "ciechanowski",
+   "lat": 52.8817,
+   "lon": 20.6193,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-05T07:06:15+00:00",
+   "last_seen": "2026-12-05T07:06:15+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Ciechanów: brak prądu",
+   "snippet": "Czy w Ciechanowie przewidywane są wyłączenia energii elektrycznej? Sprawdź szczegóły na 5.12. Czy w Ciechanowie przewidywane są wyłączenia energii elektrycznej? Sprawdź szczegóły na 5.12 &nbsp;&nbsp; ",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Ciechanów Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTS1SSUtkbjZFdWxTeWdMSlJwY0pMemVmaDVoOGhUYjdlTVlJaGFEVXJxeGloWXRpMXFfYnlwdmtWT1FOT1VwMTA2NzR4Nlo5c1dldGpmWmdydzR5Rjk0U2VrQXBNZFB0dktFbUpRXzhQYm5ybnVYR3h1VTdTaFZwZ3cyN1lWd1hnT001MU42QVFBaGkxdng3VmlxUEFWUVBad0RLLUxUaVJnUl9XSUx3dGFmRFF6UUdMWHYtQV9aTm1UM19SR19jeXZ0WnRNRzBG?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Ciechanowie przewidywane są wyłączenia energii elektrycznej? Sprawdź szczegóły na 5.12",
+     "published": "2026-12-05T07:06:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "550f116d6de3",
+   "type": "power",
+   "severity": 3,
+   "place": "Płońsk",
+   "powiat": "płoński",
+   "powiat_slug": "plonski",
+   "lat": 52.6226,
+   "lon": 20.3783,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T09:10:21+00:00",
+   "last_seen": "2026-12-04T09:10:21+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Płońsk: brak prądu",
+   "snippet": "Czy w Płońsku grożą czasowe wyłączenia prądu? Dowiedz się więcej z informacji z 4.12. Czy w Płońsku grożą czasowe wyłączenia prądu? Dowiedz się więcej z informacji z 4.12 &nbsp;&nbsp; Płońsk Nasze Mia",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Płońsk Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVVktdm9uZFhxT2plc25CeURXa0U4dzZhR2ctVXFKLWxXamstOXB4VWhDNDBHQ3NxWGNjenlEMzZzUDFWSjgwcndFZHVneFlXTXQ2YzJGT2lpUGZRd0tVdll5V0ZqazFLQXVabV9ROGR0bnZDY0YwdXZqQmp4aWNjU1NLV3U1anN4LV8yZHRRR3FMWEM3aENtV2YwOW12LVRBUnBhZjZhaXVTYU5WQkd6V2Vn?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Płońsku grożą czasowe wyłączenia prądu? Dowiedz się więcej z informacji z 4.12",
+     "published": "2026-12-04T09:10:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "550f116d6de3",
+   "type": "power",
+   "severity": 3,
+   "place": "Płońsk",
+   "powiat": "płoński",
+   "powiat_slug": "plonski",
+   "lat": 52.6226,
+   "lon": 20.3783,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T22:08:50+00:00",
+   "last_seen": "2026-12-04T22:08:50+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Płońsk: brak prądu",
+   "snippet": "Czy w Płońsku wystąpią ograniczenia w dostawie prądu? Sprawdź dostępne komunikaty z 5.12. Czy w Płońsku wystąpią ograniczenia w dostawie prądu? Sprawdź dostępne komunikaty z 5.12 &nbsp;&nbsp; Płońsk N",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Płońsk Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR3hQRERlMWs4UmxqR1prYm9nNHZOQWU0VFdzUXlwV3lpR1d1cjRIdTFhR0tETE9FbnJkODNwZl9NdGw0OXJ5NndYeGxST1JXSkRJS29zSHAwYldYUE0zUHFxaV9RTXVrU2F3ZndJRk9VYm4xNkZpTDhiQmdkMUFVUHJIaWRYN3lvWTR0aFozSDdaeTVTNW1iS3ZVMmdmUzNxLW1jWHhzNXJKRmQ2VmM2anJwYVducVVFdmlxZHJOYUlnRnVyZ210cEZMTQ?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Płońsku wystąpią ograniczenia w dostawie prądu? Sprawdź dostępne komunikaty z 5.12",
+     "published": "2026-12-04T22:08:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f28f1db5fd99",
+   "type": "power",
+   "severity": 3,
+   "place": "Ostrołęka",
+   "powiat": "ostrołęcki",
+   "powiat_slug": "ostrolecki",
+   "lat": 53.084,
+   "lon": 21.574,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T17:07:13+00:00",
+   "last_seen": "2026-12-04T17:07:13+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Ostrołęka: brak prądu",
+   "snippet": "Czy w Ostrołęce mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 5.12. Czy w Ostrołęce mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 5.12 &nbsp;&nbsp; Os",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Ostrołęka Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQmtDSGtlbzRXV3ZXbTdWbDZtaC1fREVlY2ZXeC01T3IzQXBqTWFKd05tREJaZFNLYm8teGlEWmpFVmJ4aUFKaXhkekFqYkRmX0MwUUFjcllOSlM2UVpQa0ZEVU1OODZybXJUUllXOFY5T0FuczNxM1JtRUtNbjcxZndSbHdXMFEyWUdQQzdvUzVUNUhscmpxOXdvNm1sZjFrZFF3XzhSTTFzSThMbEljd0xZMnRwZXNwbTIwbnVCRl9XcWZIeVFXcGhJMldpTy1ob1VKMmVR?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Ostrołęce mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 5.12",
+     "published": "2026-12-04T17:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "235b926bfebf",
+   "type": "power",
+   "severity": 3,
+   "place": "Płock",
+   "powiat": "płocki",
+   "powiat_slug": "plocki",
+   "lat": 52.5463,
+   "lon": 19.7065,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-05T06:05:27+00:00",
+   "last_seen": "2026-12-05T06:05:27+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Płock: brak prądu",
+   "snippet": "Czy w Płocku są możliwe przerwy w dostawie prądu? Sprawdź najnowsze aktualizacje z 5.12. Czy w Płocku są możliwe przerwy w dostawie prądu? Sprawdź najnowsze aktualizacje z 5.12 &nbsp;&nbsp; Płock Nasz",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Płock Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0VoeFJDN05QZnZUQUUyZVhQZ211clFmN1Ixb0pNOXRTMjFBTmptb1VWMVlaV1ZyejNpcFl2azF1MzVCcVJkclhjTGl0ZExBUFRneU10dkR2X2ZSTm0xeEgtRzVhNi1OX0tLc2NPTzVxSldoNzVVRWowQnRCUGc1NEQwZVVwcWNsSjFBNW1Jby1TdWhYdWFYUVJHWUV3M3VDdjFwWjhMa2NtOWZqVm00?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Płocku są możliwe przerwy w dostawie prądu? Sprawdź najnowsze aktualizacje z 5.12",
+     "published": "2026-12-05T06:05:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "60a0ac4ac95c",
+   "type": "power",
+   "severity": 3,
+   "place": "Siedlce",
+   "powiat": "siedlecki",
+   "powiat_slug": "siedlecki",
+   "lat": 52.1676,
+   "lon": 22.2902,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T16:32:51+00:00",
+   "last_seen": "2026-12-04T16:32:51+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Siedlce: brak prądu",
+   "snippet": "Net-metering wrócił? Spółdzielnie energetyczne znów rozliczają prąd w kWh. Net-metering wrócił? Spółdzielnie energetyczne znów rozliczają prąd w kWh &nbsp;&nbsp; Podlasie24.pl|Siedlce",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Podlasie24.pl|Siedlce",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeF92M0hsUzZWbmVPd3dhR2I4bGY1aDJRaDBzanY4c2U5UHRkSnZNTzQ0MDA0andoclREbVFCcTNpdU5XWjk5Y09kVGtOWnlSN3RfZDN0RGFQeG81c3VQS21ZeTZOZ3RsNFlsOEkyaXVueTgwNllCcFRNOS10YzZXb3ZFVVZsS251YkR0U1lfQ1M2U0RPSXNiTzN0VkJYaDlpb0xUUkFqcGJMWXNYVkNONHVQdmpmaXZmSTJMY3BtT1lvSUlnVVdrTlhuZVJSdw?oc=5",
+     "kind": "media_local",
+     "title": "Net-metering wrócił? Spółdzielnie energetyczne znów rozliczają prąd w kWh",
+     "published": "2026-12-04T16:32:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "782f0f0ccc90",
+   "type": "power",
+   "severity": 3,
+   "place": "Siedlce",
+   "powiat": "siedlecki",
+   "powiat_slug": "siedlecki",
+   "lat": 52.1676,
+   "lon": 22.2902,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-05T07:05:24+00:00",
+   "last_seen": "2026-12-05T07:05:24+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Siedlce: brak prądu",
+   "snippet": "Czy w Siedlcach mogą wystąpić problemy z dostawą prądu? Zobacz bieżące informacje z 5.12. Czy w Siedlcach mogą wystąpić problemy z dostawą prądu? Zobacz bieżące informacje z 5.12 &nbsp;&nbsp; Siedlce ",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Siedlce Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbmQyWUFPNFBkc0FqUm9mNmJQdk9uazBRWWtOcnNsYlVqcHFickw2QUFzcVRNRVQ3ZHJxZHBFUnlBdFBvYzBoRnBHaHktSG44bVZGeEZPeTNNRldmWjlYc09KY2ZuNUNJMExzX09HaEQtOGR3clBLZDgxZlZyVU1oRktaQ3AzWUpQVGsyc0tBN3JOTXV2UGlUcENUdE55cXhIOEJyakpVMVFOa2xVVkVnVzRJRERkOGp2VEh1b1lhT1g5XzlfSnJQUF83Q0czQzRtS1ZN?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Siedlcach mogą wystąpić problemy z dostawą prądu? Zobacz bieżące informacje z 5.12",
+     "published": "2026-12-05T07:05:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6c780dd4d705",
+   "type": "power",
+   "severity": 3,
+   "place": "Olsztyn",
+   "powiat": "olsztyński",
+   "powiat_slug": "olsztynski",
+   "lat": 53.7784,
+   "lon": 20.4801,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T11:06:27+00:00",
+   "last_seen": "2026-12-04T17:05:59+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Olsztyn: brak prądu",
+   "snippet": "Czy w Olsztynie może zabraknąć energii elektrycznej? Zobacz najnowszy przegląd informacji z 4.12. Czy w Olsztynie może zabraknąć energii elektrycznej? Zobacz najnowszy przegląd informacji z 4.12 &nbsp",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Olsztyn Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSWloeGxvU25faVE5YXpZMldWbWVkSk5YMzRocUlNcllBRVhjdXhFTXJRSVFCVzM2ZEIyNWRVN3M3WkFnWHJyS1haSXJTcDBhVWZfMDV0X1RRUHRVVjhTZDdMaUVRdVhwZFpDNVlZb2pRQnhyNzNud3FxdmYyeWZFaVEtMktkQ0ZuTFZUaVBoVnVrVERER0hGdThYdEZxR3RwSEVUOFFIcTR5Qlh4bndyODNxYlpaMDRtTVdmb0FrUGJna21Vcm9GUDhnOXJrZWtuN2V3?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Olsztynie zapowiedziano przerwy w zasilaniu? Przeczytaj najnowsze komunikaty z 5.12",
+     "published": "2026-12-04T17:05:59+00:00"
+    },
+    {
+     "name": "Olsztyn Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMU5XMUZ2VG1yTktQWFFvdnRNSnktSHpvbVF3TEJkajQzb3d1VEZpaml1OUU4ZmJsU2dmTXA5VU5jUkw1WGpnS05BUUw0d1I5aTNtVm5TZWE0MXoyenQ1R3FvSkZCbEhzWWlpZURGVmJrR2xFMEZuWHZqWm9VWXdGU3A4bmEtQl9TMjZOYUFLV3ROQkRjYTVNc21zYU5YRC14Ri1TTVlUYTJNTnZ0?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Olsztynie może zabraknąć energii elektrycznej? Zobacz najnowszy przegląd informacji z 4.12",
+     "published": "2026-12-04T11:06:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2fb504b091a1",
+   "type": "power",
+   "severity": 3,
+   "place": "Elbląg",
+   "powiat": "elbląski",
+   "powiat_slug": "elblaski",
+   "lat": 54.1522,
+   "lon": 19.4088,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T12:06:49+00:00",
+   "last_seen": "2026-12-04T12:06:49+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Elbląg: brak prądu",
+   "snippet": "Czy w Elblągu może braknąć prądu? Sprawdź najnowsze informacje z 5.12. Czy w Elblągu może braknąć prądu? Sprawdź najnowsze informacje z 5.12 &nbsp;&nbsp; Elbląg Nasze Miasto",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Elbląg Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUDVZck5TMEdWQ2lRaDZUNWZPelRQMm40VGNnR2xGU214LU1yelc2SDhwSkoxMGJzZTI3YW95dmlHLWxheFd2YjJJT3V1UUJzZjJjSS1IQ0Vna0NtU3pPZDZaY3M2ODBJTkJCSzlOWUpyN0FqUjBuRk9aS0JUaXJpdmhLYUM1QWFzZDQ0aWVrTnlnN1IwaWJGZzlQR25vTjJLdnhXYURwVXptSmsxSUFuYkZxcG9aX0toQXVSOVRWeWtDcDA1YlBmalV2VWl6d28?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Elblągu może braknąć prądu? Sprawdź najnowsze informacje z 5.12",
+     "published": "2026-12-04T12:06:49+00:00"
+    },
+    {
+     "name": "Elbląg Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHBwWXRhbTJwYWRfbkNnOGZwSHdnUURzR253a3AtSnRYeEk3SlN2QzB0b1IxYllmYTBKRXlFN0txekM1RGR0N3M0NkFfNlJ3OUM5MUlYM2Utai0wQzY2YjY0VFNXRmNwUGVSc2JLbFdiSjZJLW9UVjAzM2RkUFdoRk4tLWRrQlpCaHNVczB2STI4WkppV3JibzYwUzJZRnNXWTVuRzFOYnBCV3FKdXc?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Elblągu występuje ryzyko blackoutu? Przejrzyj najnowsze informacje z 5.12",
+     "published": "2026-12-04T12:06:49+00:00"
+    },
+    {
+     "name": "Elbląg Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWtTb0N1NW1Sb3IwZWZnWlNrRkxRUWczM0RzdktyRVBzSFloRWN3NEZjY1RMWTVnb08yM3F5U2htMWV3Y19fUjNJZzRPSGpQc2V6OE9aTkJlVXc2dUhGNXgwUjhjeWg2cVMtYi1Id0FXZFVsMVNyWFU0SDlFMWt1UmlQSkE0STFwM3oyUHBmbnRXN0x1ZnJsaUx0c0Zub0V6aVRnYlljYThQN0VaWmsxejM1aWtPRFBtb2hKUUp0cVdrRm1kU3N6Y0twaw?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Elblągu są możliwe przerwy w dostawie prądu? Sprawdź najnowsze aktualizacje z 4.12",
+     "published": "2026-12-04T12:06:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bbeff898b7c5",
+   "type": "power",
+   "severity": 3,
+   "place": "Elbląg",
+   "powiat": "elbląski",
+   "powiat_slug": "elblaski",
+   "lat": 54.1522,
+   "lon": 19.4088,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-05T07:05:08+00:00",
+   "last_seen": "2026-12-05T07:05:08+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Elbląg: brak prądu",
+   "snippet": "Czy w Elblągu zapowiedziano przerwy w zasilaniu? Przeczytaj najnowsze komunikaty z 5.12. Czy w Elblągu zapowiedziano przerwy w zasilaniu? Przeczytaj najnowsze komunikaty z 5.12 &nbsp;&nbsp; Elbląg Nas",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Elbląg Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3loVEVJSmRPSkh5d0RBLWw4bkxXZFFQTkpPc0hoRVhXR19BVWZiakxCVnFzbU5CaWNYSDA5Tnk3WWlEWWZIWGs3V1dmSjg3dHM4c2N5bndHQkNnY2Fka01JZmxOZWhEbTQ3cnhEVVhFVEM1LTJiaUlwZThTd0h5YVBrbW5HT2hBbU5lcHVRMEFvRnZmRUs1VmpJdmpKNkZoekhGWkNTS09pYl9lRzFuemlmbjFaTE9Day1J?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Elblągu zapowiedziano przerwy w zasilaniu? Przeczytaj najnowsze komunikaty z 5.12",
+     "published": "2026-12-05T07:05:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e0f2074716bd",
+   "type": "power",
+   "severity": 3,
+   "place": "Szczytno",
+   "powiat": "szczycieński",
+   "powiat_slug": "szczycienski",
+   "lat": 53.563,
+   "lon": 20.987,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-05T15:08:33+00:00",
+   "last_seen": "2026-12-05T15:08:33+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Szczytno: brak prądu",
+   "snippet": "Czy w Szczytnie mieszkańcy mogą zostać bez zasilania? Poznaj najświeższe dane z 5.12. Czy w Szczytnie mieszkańcy mogą zostać bez zasilania? Poznaj najświeższe dane z 5.12 &nbsp;&nbsp; Szczytno Nasze M",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Szczytno Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSmxBcGlHeE5yMXB2UFhWWmhGMlg2SlRjUGV5MGE2ejU1Z1ZfVC1pX3czdWpRb0ZBZEhYQWpKR2JCSWlNZ2tkNTVONy05N1ZLSUY2TTZ4MTZpSEljZVA2bUFSeU1EVkowaWFfTlFiZjVSV1hvd3FBb2N5QnkzOFNqc0ZoRG0zZ2s4ZkFGUVVkZ3BuZmVJRG9pRDUzdWdUVXR0Tnl5UGpycTRYWnRhZXU4bi1JSUVuWEF2U3pzMVhTS2FKTXZCczU5UURKWUY1dGNVc1JYZw?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Szczytnie mieszkańcy mogą zostać bez zasilania? Poznaj najświeższe dane z 5.12",
+     "published": "2026-12-05T15:08:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "39e6382008b3",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat ostrowski",
+   "powiat": "ostrowski",
+   "powiat_slug": "ostrowski",
+   "lat": 52.7822,
+   "lon": 22.0097,
+   "radius_km": 19.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat ostrowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e0c88b391748",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat ostrołęcki",
+   "powiat": "ostrołęcki",
+   "powiat_slug": "ostrolecki",
+   "lat": 53.1619,
+   "lon": 21.5006,
+   "radius_km": 25.8,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat ostrołęcki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "75a7db89b224",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat płoński",
+   "powiat": "płoński",
+   "powiat_slug": "plonski",
+   "lat": 52.6275,
+   "lon": 20.3545,
+   "radius_km": 20.9,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat płoński: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "10e980fdc304",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat grajewski",
+   "powiat": "grajewski",
+   "powiat_slug": "grajewski",
+   "lat": 53.5577,
+   "lon": 22.4808,
+   "radius_km": 17.5,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat grajewski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fa97496a271d",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat zambrowski",
+   "powiat": "zambrowski",
+   "powiat_slug": "zambrowski",
+   "lat": 53.0071,
+   "lon": 22.2607,
+   "radius_km": 15.3,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat zambrowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d4bd0473f514",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat ełcki",
+   "powiat": "ełcki",
+   "powiat_slug": "elcki",
+   "lat": 53.8221,
+   "lon": 22.4004,
+   "radius_km": 18.8,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat ełcki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9e647b121c03",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat giżycki",
+   "powiat": "giżycki",
+   "powiat_slug": "gizycki",
+   "lat": 53.9988,
+   "lon": 21.8441,
+   "radius_km": 18.9,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat giżycki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "da22fb60e52c",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat mrągowski",
+   "powiat": "mrągowski",
+   "powiat_slug": "mragowski",
+   "lat": 53.8134,
+   "lon": 21.3654,
+   "radius_km": 18.4,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat mrągowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9671e20ddcbd",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat białostocki",
+   "powiat": "białostocki",
+   "powiat_slug": "bialostocki",
+   "lat": 53.0991,
+   "lon": 23.2368,
+   "radius_km": 30.8,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat białostocki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dad19005c89a",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat suwalski",
+   "powiat": "suwalski",
+   "powiat_slug": "suwalski",
+   "lat": 54.1734,
+   "lon": 22.8516,
+   "radius_km": 20.4,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat suwalski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "01a91a71ab0b",
+   "type": "weather",
+   "severity": 2,
+   "place": "m. Łomża",
+   "powiat": "Łomża",
+   "powiat_slug": "lomza",
+   "lat": 53.1743,
+   "lon": 22.0584,
+   "radius_km": 3.2,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "m. Łomża: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2732a4903257",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat bielski",
+   "powiat": "bielski",
+   "powiat_slug": "bielski",
+   "lat": 52.7481,
+   "lon": 23.0565,
+   "radius_km": 21.0,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat bielski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ff1b36b190c3",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat moniecki",
+   "powiat": "moniecki",
+   "powiat_slug": "moniecki",
+   "lat": 53.4104,
+   "lon": 22.7918,
+   "radius_km": 21.0,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat moniecki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ff747ccc7893",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat nowomiejski",
+   "powiat": "nowomiejski",
+   "powiat_slug": "nowomiejski",
+   "lat": 53.4382,
+   "lon": 19.5264,
+   "radius_km": 14.8,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat nowomiejski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "08ac7a46c41e",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat sierpecki",
+   "powiat": "sierpecki",
+   "powiat_slug": "sierpecki",
+   "lat": 52.8292,
+   "lon": 19.6948,
+   "radius_km": 16.5,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat sierpecki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fdf22e6f23a3",
+   "type": "weather",
+   "severity": 2,
+   "place": "m. Płock",
+   "powiat": "Płock",
+   "powiat_slug": "plock",
+   "lat": 52.5375,
+   "lon": 19.7016,
+   "radius_km": 5.3,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "m. Płock: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "360aec78ec8f",
+   "type": "weather",
+   "severity": 2,
+   "place": "m. Siedlce",
+   "powiat": "Siedlce",
+   "powiat_slug": "siedlce",
+   "lat": 52.1651,
+   "lon": 22.2712,
+   "radius_km": 3.2,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "m. Siedlce: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4db6fc7ac831",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat działdowski",
+   "powiat": "działdowski",
+   "powiat_slug": "dzialdowski",
+   "lat": 53.2702,
+   "lon": 20.0226,
+   "radius_km": 17.4,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat działdowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7ffc94fa6a9b",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat nidzicki",
+   "powiat": "nidzicki",
+   "powiat_slug": "nidzicki",
+   "lat": 53.3645,
+   "lon": 20.4739,
+   "radius_km": 17.5,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat nidzicki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "85d4a2bd86ac",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat olecki",
+   "powiat": "olecki",
+   "powiat_slug": "olecki",
+   "lat": 54.0532,
+   "lon": 22.4143,
+   "radius_km": 16.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat olecki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ca5f468238c4",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat piski",
+   "powiat": "piski",
+   "powiat_slug": "piski",
+   "lat": 53.6616,
+   "lon": 21.8415,
+   "radius_km": 23.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat piski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "25d5e38064e2",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat szczycieński",
+   "powiat": "szczycieński",
+   "powiat_slug": "szczycienski",
+   "lat": 53.5429,
+   "lon": 21.0175,
+   "radius_km": 24.8,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat szczycieński: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b88c16272fd6",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat gołdapski",
+   "powiat": "gołdapski",
+   "powiat_slug": "goldapski",
+   "lat": 54.2757,
+   "lon": 22.3254,
+   "radius_km": 15.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat gołdapski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f2f15037f919",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat ciechanowski",
+   "powiat": "ciechanowski",
+   "powiat_slug": "ciechanowski",
+   "lat": 52.858,
+   "lon": 20.6066,
+   "radius_km": 18.4,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat ciechanowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cee6340c287e",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat augustowski",
+   "powiat": "augustowski",
+   "powiat_slug": "augustowski",
+   "lat": 53.8141,
+   "lon": 23.1088,
+   "radius_km": 23.0,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat augustowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "91ab557116ca",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat hajnowski",
+   "powiat": "hajnowski",
+   "powiat_slug": "hajnowski",
+   "lat": 52.748,
+   "lon": 23.5832,
+   "radius_km": 22.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat hajnowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6f79a81f9641",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat kolneński",
+   "powiat": "kolneński",
+   "powiat_slug": "kolnenski",
+   "lat": 53.4003,
+   "lon": 21.9722,
+   "radius_km": 17.3,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat kolneński: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c883e6e9cce0",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat łomżyński",
+   "powiat": "łomżyński",
+   "powiat_slug": "lomzynski",
+   "lat": 53.1991,
+   "lon": 22.0739,
+   "radius_km": 20.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat łomżyński: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4d123024f9ac",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat sejneński",
+   "powiat": "sejneński",
+   "powiat_slug": "sejnenski",
+   "lat": 54.087,
+   "lon": 23.3044,
+   "radius_km": 16.5,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat sejneński: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e8b0887e6fdc",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat siemiatycki",
+   "powiat": "siemiatycki",
+   "powiat_slug": "siemiatycki",
+   "lat": 52.4832,
+   "lon": 22.8982,
+   "radius_km": 21.5,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat siemiatycki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "69f419ba7e1b",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat sokólski",
+   "powiat": "sokólski",
+   "powiat_slug": "sokolski",
+   "lat": 53.4624,
+   "lon": 23.4277,
+   "radius_km": 25.5,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat sokólski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0e72bb343537",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat wysokomazowiecki",
+   "powiat": "wysokomazowiecki",
+   "powiat_slug": "wysokomazowiecki",
+   "lat": 52.8763,
+   "lon": 22.5654,
+   "radius_km": 20.2,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat wysokomazowiecki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7e0dde30de16",
+   "type": "weather",
+   "severity": 2,
+   "place": "m. Białystok",
+   "powiat": "Białystok",
+   "powiat_slug": "bialystok",
+   "lat": 53.1322,
+   "lon": 23.1588,
+   "radius_km": 5.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "m. Białystok: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5d043081954d",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat przasnyski",
+   "powiat": "przasnyski",
+   "powiat_slug": "przasnyski",
+   "lat": 53.1388,
+   "lon": 20.9137,
+   "radius_km": 19.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat przasnyski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "abd04d130820",
+   "type": "weather",
+   "severity": 2,
+   "place": "m. Suwałki",
+   "powiat": "Suwałki",
+   "powiat_slug": "suwalki",
+   "lat": 54.0999,
+   "lon": 22.9317,
+   "radius_km": 4.6,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "m. Suwałki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5fc879b6ec5b",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat sokołowski",
+   "powiat": "sokołowski",
+   "powiat_slug": "sokolowski",
+   "lat": 52.4914,
+   "lon": 22.2835,
+   "radius_km": 19.0,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat sokołowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "19f0a710d8a5",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat makowski",
+   "powiat": "makowski",
+   "powiat_slug": "makowski",
+   "lat": 52.9245,
+   "lon": 21.2035,
+   "radius_km": 18.4,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat makowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d72775a7ef85",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat mławski",
+   "powiat": "mławski",
+   "powiat_slug": "mlawski",
+   "lat": 53.0515,
+   "lon": 20.3635,
+   "radius_km": 19.4,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat mławski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5478aa69abbb",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat płocki",
+   "powiat": "płocki",
+   "powiat_slug": "plocki",
+   "lat": 52.5501,
+   "lon": 19.8396,
+   "radius_km": 23.9,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat płocki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "21956ec94748",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat pułtuski",
+   "powiat": "pułtuski",
+   "powiat_slug": "pultuski",
+   "lat": 52.6767,
+   "lon": 21.0421,
+   "radius_km": 16.2,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat pułtuski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c38be6aa91be",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat siedlecki",
+   "powiat": "siedlecki",
+   "powiat_slug": "siedlecki",
+   "lat": 52.174,
+   "lon": 22.3177,
+   "radius_km": 22.6,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat siedlecki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0750d44ced8a",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat węgrowski",
+   "powiat": "węgrowski",
+   "powiat_slug": "wegrowski",
+   "lat": 52.4596,
+   "lon": 21.8895,
+   "radius_km": 19.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat węgrowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b4b579362f1e",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat wyszkowski",
+   "powiat": "wyszkowski",
+   "powiat_slug": "wyszkowski",
+   "lat": 52.6465,
+   "lon": 21.4677,
+   "radius_km": 16.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat wyszkowski: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fc3aa8738c1a",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat żuromiński",
+   "powiat": "żuromiński",
+   "powiat_slug": "zurominski",
+   "lat": 53.0292,
+   "lon": 19.906,
+   "radius_km": 16.0,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat żuromiński: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "20d8887af697",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat łosicki",
+   "powiat": "łosicki",
+   "powiat_slug": "losicki",
+   "lat": 52.2248,
+   "lon": 22.8407,
+   "radius_km": 15.7,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat łosicki: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8fcf3209a706",
+   "type": "weather",
+   "severity": 2,
+   "place": "m. Ostrołęka",
+   "powiat": "Ostrołęka",
+   "powiat_slug": "ostroleka",
+   "lat": 53.0821,
+   "lon": 21.5948,
+   "radius_km": 3.3,
+   "valid_to": "2026-12-06T12:00:00+01:00",
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "m. Ostrołęka: Opady marznące, stopień 1",
+   "snippet": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad3df3d3ace4",
+   "type": "disaster",
+   "severity": 2,
+   "place": "woj. podlaskie",
+   "powiat": "podlaskie",
+   "powiat_slug": "podlaskie",
+   "lat": 53.2,
+   "lon": 22.9,
+   "radius_km": 60.0,
+   "valid_to": null,
+   "first_seen": "2026-12-05T20:19:10.547030+00:00",
+   "last_seen": "2026-12-05T20:19:10.547030+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "woj. podlaskie: Susza hydrologiczna, stopień -1",
+   "snippet": "podlaskie, Bug, susza hydrologiczna",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia hydro",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "podlaskie, Bug, susza hydrologiczna",
+     "published": "2026-12-05T20:19:10.547030+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0d3c38bae89c",
+   "type": "disaster",
+   "severity": 2,
+   "place": "Ciechanów",
+   "powiat": "ciechanowski",
+   "powiat_slug": "ciechanowski",
+   "lat": 52.8817,
+   "lon": 20.6193,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T09:38:00+00:00",
+   "last_seen": "2026-12-04T10:44:52+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Ciechanów: klęska żywiołowa",
+   "snippet": "Pożary w dwóch domach w okolicy Ciechanowa [zdjęcia]. Pożary w dwóch domach w okolicy Ciechanowa [zdjęcia] &nbsp;&nbsp; Ciechanowinaczej.pl",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Ciechanowinaczej.pl",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tYmZ5aS1QaDl2aGxDWVpvREt6WUEtV1p0SGt3RW5ad2pHWFdXSUcxN0dxZmZpYTJ3b3l5ZVhpaW1vT3dVbDBmOWVIWFdVYXpWTkEteFVjWk9CWUh0Wlh2RnhVdXVBOWU4d1pGV1JBdi1ieDB6eXZ0OUdseGs?oc=5",
+     "kind": "media_local",
+     "title": "Zdjęcia Awanse i nagrody w komendzie straży pożarnej w Ciechanowie - fotorelacja",
+     "published": "2026-12-04T10:44:52+00:00"
+    },
+    {
+     "name": "Ciechanowinaczej.pl",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45VmNYd0NRSmR5Q2tIQlFSMWU1NkktOTNPUmItVXp6R2JRZjdkWnJyN0ZRakZNSC13bVBSOFkxVkJVSVh2VmlENE9kdHZOUG1kZlZ4WTVYQVU1Vi00TmdiZUt1c2VSanNmMlE0Sm9Qb19wNXczMWZrcWQ4QnplUQ?oc=5",
+     "kind": "media_local",
+     "title": "Awanse i nagrody w komendzie straży pożarnej w Ciechanowie",
+     "published": "2026-12-04T10:44:52+00:00"
+    },
+    {
+     "name": "Ciechanowinaczej.pl",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GRVQxUm9vcURid2ZRWkxEQ08zTTBPNXB0cXZRM0dlcmFwekJzaTFOaVVIVEJTYk82ZGdHQTVhdDFtdWtFSGxlUUdpNVpRV2N6WUxmTXFibjA4eF9xVEJkdHRZdU10ck0wSTNzUTl1MThfemhZ?oc=5",
+     "kind": "media_local",
+     "title": "Pożary w dwóch domach w okolicy Ciechanowa [zdjęcia]",
+     "published": "2026-12-04T09:38:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cc70258a2280",
+   "type": "disaster",
+   "severity": 2,
+   "place": "Płońsk",
+   "powiat": "płoński",
+   "powiat_slug": "plonski",
+   "lat": 52.6226,
+   "lon": 20.3783,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T12:47:00+00:00",
+   "last_seen": "2026-12-04T12:47:00+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Płońsk: klęska żywiołowa",
+   "snippet": "Pożar domu letniskowego w Płońsku. Straty oszacowano na 40 tys. zł. Pożar domu letniskowego w Płońsku. Straty oszacowano na 40 tys. zł &nbsp;&nbsp; Radio Płońsk",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Radio Płońsk",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVF85STlHVC01a2JnSDdMU0c1UVdXQldpSTREMkRSS1JhcFV1aHozZHJBMGt6QS0zMkUxTjB0SnZ3NDhTMlctUnd2ZEpkdXVrczJITWl1SlJmS1VmUUxlVkJHY2J5cW9lVC1CM2VjWnhXajNnTWRkRHRUcE1USjZGb2NSMGtpU2ZDb1VDTm5hcVpYZFNKOWdIbGJaYWJNRmt5dHZNMEZGSlI?oc=5",
+     "kind": "media_local",
+     "title": "Pożar domu letniskowego w Płońsku. Straty oszacowano na 40 tys. zł",
+     "published": "2026-12-04T12:47:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6db37285d731",
+   "type": "disaster",
+   "severity": 2,
+   "place": "Płock",
+   "powiat": "płocki",
+   "powiat_slug": "plocki",
+   "lat": 52.5463,
+   "lon": 19.7065,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T15:31:36+00:00",
+   "last_seen": "2026-12-04T15:31:36+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Płock: klęska żywiołowa",
+   "snippet": "Pożar w Płocku. Palił się dom, sześć zastępów na miejscu. Pożar w Płocku. Palił się dom, sześć zastępów na miejscu &nbsp;&nbsp; Portal Płock",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Portal Płock",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFdaN19KWkdCVlBRMlJKWWExV3lJYU12RVFMSjh4SXpKdWJwRlQtMXBQaTI4TG5jYWNQSlB4YjJvX0lfcXpKN25YbkY2clJBMVhmTG9IS1BNQXpiZERlQjFMaUVva2JOSGNjQU82LVhWZWVnZldXVjRBWjFzdzlFVEpnQjJ0bkZPaFFsOVRYYXVVTm5TclNaN29oQ1VBWmQ4cXdYVllUbGxtdkRS?oc=5",
+     "kind": "media_local",
+     "title": "Pożar w Płocku. Palił się dom, sześć zastępów na miejscu",
+     "published": "2026-12-04T15:31:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fe0040250d1",
+   "type": "disaster",
+   "severity": 2,
+   "place": "Białystok",
+   "powiat": "białostocki",
+   "powiat_slug": "bialostocki",
+   "lat": 53.1325,
+   "lon": 23.1688,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T16:51:57+00:00",
+   "last_seen": "2026-12-04T16:51:57+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Białystok: klęska żywiołowa",
+   "snippet": "Pożar mieszkania przy Towarowej w Białymstoku. Policjanci ewakuowali mieszkańców i uratowali psa [WIDEO]. Pożar mieszkania przy Towarowej w Białymstoku. Policjanci ewakuowali mieszkańców i uratowali p",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "TVP Białystok",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT2ZYSUFmOTJhUXJqUGtHTzloa3JlazBDS2dISDhEZllCWkh4bUgxZVFoclhlSUZZd3pvM3lGMGZqbFdjbndZdDQzQm9QcmVvSXBkd0VFOG9SQ3Y3amZPRmlCbEpBM2l4VlpDZXlyYUphQjJJUnhZaldMSHJmcmVUY1hXUkpWRjMyZWFOU0w1NXpnY1lyVGhVb3JxM09obkFhWjdmYTBONUJQOVpWb1dKbWFmWjNuOEtGMFRGNzVCQ1BsX3pWb081LWRHWGlTWEpt?oc=5",
+     "kind": "media_local",
+     "title": "Pożar mieszkania przy Towarowej w Białymstoku. Policjanci ewakuowali mieszkańców i uratowali psa [WIDEO]",
+     "published": "2026-12-04T16:51:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a766332cae08",
+   "type": "disaster",
+   "severity": 2,
+   "place": "Ostróda",
+   "powiat": "ostródzki",
+   "powiat_slug": "ostrodzki",
+   "lat": 53.696,
+   "lon": 19.964,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-04T08:33:32+00:00",
+   "last_seen": "2026-12-04T08:33:32+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Ostróda: klęska żywiołowa",
+   "snippet": "Pożar w Łukcie. Na miejscu pracowało 9 jednostek straży pożarnej - Nasz Głos Ostróda. Pożar w Łukcie. Na miejscu pracowało 9 jednostek straży pożarnej - Nasz Głos Ostróda &nbsp;&nbsp; Nasz Głos Ostród",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Nasz Głos Ostróda",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGlHbzZXRjduVk5yNDI0R29Vd183M1ZRa1NUZGVnb015elkyQ2VIQzJpV2VUMmN2bFM4eW40T2dwTE9xUWgyN05aRVJJOTBubEotNWZTZUtPaG1hREdua0wxY2ZwTWlXOFlfMFlEUDFyT295b1FiUG5jR1lQSlYxWkV2T0MxbkhSdVJxSkFEOGpQc2p4dy1j0gGXAUFVX3lxTE00aUdvNldGN25WTnI0MjRHb1V3XzczVlFrU1RkZWdvTXl6WTJDZUhDMmlXZVQyY3ZsUzh5bjRPZ3BMT3FRaDI3TlpFUkk5MG5sSi01ZlNlS09obWFER25rTDFjZnBNaVc4WV8wWURQMXJPb3lvUWJQbmNHWVBKVjFaRXZPQzFuSFJ1UnFKQUQ4alBzanh3LWM?oc=5",
+     "kind": "media_local",
+     "title": "Pożar w Łukcie. Na miejscu pracowało 9 jednostek straży pożarnej - Nasz Głos Ostróda",
+     "published": "2026-12-04T08:33:32+00:00"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "weather": "good",
+  "disaster": "partial",
+  "power": "partial",
+  "water": "partial",
+  "infrastructure": "weak",
+  "epidemic": "weak",
+  "unrest": "weak",
+  "shortage": "weak",
+  "power_live": false
+ },
+ "source_status": {
+  "imgw_meteo": "ok (46)",
+  "imgw_hydro": "ok (1)",
+  "google_news": "ok (146)",
+  "energa_biezace": "wyłączone",
+  "pge_bialystok": "wyłączone",
+  "shelters": "bez zmian (26078 punktów, stan 2026-11-10)",
+  "poi": "ok (pharmacy: 2639, fuel: 1812, hospital: 219, school: 3587, bridge: 1105, military: 266); błędy: pharmacy, fuel, hospital, bridge, military"
+ },
+ "labels": {
+  "power": "brak prądu",
+  "water": "awaria wody",
+  "weather": "zagrożenie pogodowe",
+  "disaster": "klęska żywiołowa",
+  "infrastructure": "awaria infrastruktury",
+  "epidemic": "zagrożenie epidemiologiczne",
+  "unrest": "niepokoje",
+  "shortage": "braki w sklepach",
+  "sabotage": "podejrzenie sabotażu",
+  "other": "zdarzenie"
+ }
+}
