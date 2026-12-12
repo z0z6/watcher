@@ -1,0 +1,1127 @@
+{
+ "generated_at": "2026-12-12T08:39:09.696327+00:00",
+ "events": [
+  {
+   "id": "6adea2a6ce0b",
+   "type": "disaster",
+   "severity": 3,
+   "place": "Olecko",
+   "powiat": "olecki",
+   "powiat_slug": "olecki",
+   "lat": 54.0378,
+   "lon": 22.5044,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-10T23:06:59+00:00",
+   "last_seen": "2026-12-11T13:24:00+00:00",
+   "credibility": 100,
+   "verdict": "likely",
+   "attribution_claimed": false,
+   "summary": "Olecko: klęska żywiołowa",
+   "snippet": "Pożar hali fabryki łodzi w Olecku. Zawaliła się hala. Pożar hali fabryki łodzi w Olecku. Zawaliła się hala &nbsp;&nbsp; Wiadomości Onet",
+   "reasons": [
+    "11 niezależnych źródeł"
+   ],
+   "sources": [
+    {
+     "name": "TVN24",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzZ1TThqNFZCVTV5cUxoS0J4X0ZEVlh6SXFXT2o1eGhreE5pUk1ZaXlTcWFNSnpCOGF6QWZkaExCVTJmVTg5WjdrNng1ZG5DYnRVZ3dSRjQyQ3FVU19yOVFjQzVCbFdPbTlhLXVpS3h4eVhHQnppM3I5NmlpSlR3X1VLenM0QlpnN2RCeFh6LWdyWE5La0dVOFRB?oc=5",
+     "kind": "media_national",
+     "title": "Śledztwo po pożarze hal stoczniowych w Olecku. Straty szacowane na 26 milionów złotych",
+     "published": "2026-12-11T11:08:35+00:00"
+    },
+    {
+     "name": "Wiadomości Onet",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWlkQm9nUmFSZnp6a0RRTFpCc0NQSGwzZUJBVUFVMkItTmY4Rk9jX21Hb0lwaVNGY3BYN1k0bGJSNi00QzJQdkw1XzBLV2F1NWVyekxxaFUyRndaQjVPMkVBNmpXR21fcXRDNzU4X1RmUkt0UUJDemN0RkdVUjhFQTVTMk5TVGJLcTQtR3N0TktkdmpPdWxMSWpUS3pjdmI2Y19zUjRYMk41VEhzTEl0cUx3UU1YcmFKTHVraUhpUzZJZw?oc=5",
+     "kind": "media_national",
+     "title": "Pożar hali fabryki łodzi w Olecku. Zawaliła się hala",
+     "published": "2026-12-10T23:06:59+00:00"
+    },
+    {
+     "name": "Newsmax Polska",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMEF2d3Q1azJORnFsN1lram90aVFmUDBTaWdvbVVyMFJFRHY0aWdJeE1Bb2hySjNHVDBDWkRDaXVqaENpYm5UOFNvWVpvcFpBZWc3Rm1pWXZpN0J3NnpsRTdoNWVMMzEzOTJVT1NTRHplN1BuVnotcVJ3enlZNW9YUkpFSk8xLWxPRkhfeE5tM25zdk9aQzJ1R3dVWmVhUG8?oc=5",
+     "kind": "media_local",
+     "title": "Pożar w Olecku. Straty oszacowano na 26 mln zł",
+     "published": "2026-12-11T13:24:00+00:00"
+    },
+    {
+     "name": "Interia Wydarzenia",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbzZUbk5fa2xMZjZTY1pQRXd0STVQM3dXYzVNTVNUOWY0YlQ3M1pSaE1mcTFOcW5ZdXR1VnRXcGlFekVTbE9odTlqeHIwS3BrZzVjb1pBcFIxTjJ4enFiQzd0RUVmd0VGaGdIWXg3XzZiU3VJNGpyTEVKeDZ4TUZ5VjJPVHNvaFlpU0tSYk8xS2dyWnZzM2I1Rl85ekcxVUphaTNlaTRKR1pvY0w4TTVRanItOXhOTTRxZXpsSkl4VC1uOE1RbWc?oc=5",
+     "kind": "media_local",
+     "title": "Pożar ogromnej hali w Olecku. Prokuratura przekazała nowe informacje",
+     "published": "2026-12-11T12:59:47+00:00"
+    },
+    {
+     "name": "GAZETA dziennik Polonii w Kanadzie",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTXkzenAyMFk3bXlaeXBGWWllVDRxT1F4MnJfUXZ5b0lvV1RUUFNyY0NKaUMyQktEVHI2MEJRa1lzOHB2VjlIblhOVHBqbEJEaGQ0QnhkNm9XTWFsUk1xTlg0aWVvY2s2LTV3bEhjbklWY2ZXbEFneUZHS0pZR3M5dVA0WlpCSmZ0NWxmZw?oc=5",
+     "kind": "media_local",
+     "title": "Strażacy opanowali pożar hal stoczniowych w Olecku",
+     "published": "2026-12-11T10:40:37+00:00"
+    },
+    {
+     "name": "Dziennik Powiatowy",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRkpEamt6ZGttTmVFWGVqcHFNaWc5VjFBak5sb0FpeWpud24zM09lZ2NZQ21Gek9zWE9SaDh3elpzWHVsM3NNVFBKdWx0NHRJR2E2eDZ2T3lfWFl1Q2otVTFRWEtBakZuVVJKcGV1MVBId2MwMU9Uc2ZhLW5iSE0xWTdLNURNV1llRWQwaEFlQ01PTEVabFZjeXJRT0FZWEdaTEJfVFhRbVoyUnl5MGE5blFMeDlRYjNTeGl0M00zTQ?oc=5",
+     "kind": "media_local",
+     "title": "Hala produkcyjna w Olecku zniszczona przez pożar. Strażacy kończą dogaszanie",
+     "published": "2026-12-11T09:14:00+00:00"
+    },
+    {
+     "name": "GazetaOlsztynska.pl",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTXzdzNjhEYVYwRXBfOVh4NExxM3Z4ZWNRODVJTnhFbFFDQmtOLWVlRUktcTNYUWFnYkxkWDFJS0F1NUpYTk1jcHc5T2lqQ3EzTzd2N3RkcHJmSXIwSUx2ZmthYWh0WVZJa2NHc2s4M1BuOUZqT1E?oc=5",
+     "kind": "media_local",
+     "title": "Ogromny pożar w Olecku. Trwa dogaszanie hali produkcyjnej",
+     "published": "2026-12-11T07:43:41+00:00"
+    },
+    {
+     "name": "Gazeta Współczesna",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa01KcHV3SmJ6UEVDbjVRU2FMYUk4aE82bFJzaUVseGhCQmtNWjlwenNnbU5leTlINmg0aFBnYjQ3QzFtV2xnX1pMWkRBeFRsS2lCbVlkekRpM2oyMTRLZlAtQmJaNlE1NGYyWmM3bnZVbncwYmQzU1pWeFY4SGU3SVVTYjRNdGU1SmcxOTlHQmZmblJZclFjOWdQam14MHh5UU1n?oc=5",
+     "kind": "media_local",
+     "title": "Wielki pożar hali produkcyjnej w zakładach Technolab w Olecku",
+     "published": "2026-12-11T06:25:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "be70d0af871e",
+   "type": "disaster",
+   "severity": 3,
+   "place": "Olsztyn",
+   "powiat": "olsztyński",
+   "powiat_slug": "olsztynski",
+   "lat": 53.7784,
+   "lon": 20.4801,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-10T20:41:44+00:00",
+   "last_seen": "2026-12-10T21:46:36+00:00",
+   "credibility": 84,
+   "verdict": "likely",
+   "attribution_claimed": false,
+   "summary": "Olsztyn: klęska żywiołowa",
+   "snippet": "Pożar hali w Olecku. Sytuacja jest rozwojowa. Pożar hali w Olecku. Sytuacja jest rozwojowa &nbsp;&nbsp; TVP Olsztyn",
+   "reasons": [
+    "2 niezależnych źródeł"
+   ],
+   "sources": [
+    {
+     "name": "Radio Olsztyn",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdU1UUHE3LS1kTGNrMk9GRG5vZzU4cW9TSEQ0aTFRZHozdUJuTFlzcFZRNThYckR5bk1PM3JycUhsSjlyMmcxOWpSMUtiQjZHR3ZCWFNac1RodlZiTlVlbVVHVGZZTzNfUzJiVVpSUHoyR2VhZjJoa1FibmNZem9CRjZKdEpnMHc?oc=5",
+     "kind": "media_local",
+     "title": "Pożar w Olecku. Płonie zakład produkujący łodzie",
+     "published": "2026-12-10T21:46:36+00:00"
+    },
+    {
+     "name": "TVP Olsztyn",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmlaY3FwbXZ5NDAxVENJcE1idEQwbmF2Z3VGMWRybmhZb2tYRzhfUUR1NmtkRVExdVhnNlgzRkNoalZmNWZ0Mlpfdk50eE1kOU1yRVcycW5ndkx2MDZqVkV4NWRTRnRBZ04tM0ZCUUJzaC1ycnpqemZNTFRBYmVOLQ?oc=5",
+     "kind": "media_local",
+     "title": "Pożar hali w Olecku. Sytuacja jest rozwojowa",
+     "published": "2026-12-10T20:41:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "084fb7f49116",
+   "type": "power",
+   "severity": 3,
+   "place": "Płońsk",
+   "powiat": "płoński",
+   "powiat_slug": "plonski",
+   "lat": 52.6226,
+   "lon": 20.3783,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T17:07:38+00:00",
+   "last_seen": "2026-12-11T17:07:38+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Płońsk: brak prądu",
+   "snippet": "Czy w Płońsku mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 11.12. Czy w Płońsku mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 11.12 &nbsp;&nbsp; Płoń",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Płońsk Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY3dtNC1hc2RuVW1GZGEtMkhsTzZmSFktRWZTSFpDWXBtaDJtQVhPX1JVTWl0emVjcW1nZ2ZxZUtleGlYX0pMNDhza1RBX1BPRWl0bkU4dGtXNnZHek5pekl0R0xjaWtNQTI1czhEN015a0dHcFRidEs1c1E5dmNTUG9tX2FFTFlzYnBFLUZHeXBNQlFFSDVVc2ZSUHdpUG82bzU4a3BRS05Od1JTWEFobEhPNWJpb0toTWh4N1gzaHo4NEZ2QWI2QU1GODRIS1p5?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Płońsku mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 11.12",
+     "published": "2026-12-11T17:07:38+00:00"
+    },
+    {
+     "name": "Płońsk Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGpGb3I0WVFhLTFPWS1RY0UzZW5BT1d0WHEza0txQUlKNmRQeUxxaXZoUk15SHI4UGR5TWV2MmRZVUNYNjZMdDBobl9EY0hWbUpMbGFQanVRR3Yxa1U0ZE1TaVBQcjdOZjJsSEFOVFl3MHEtWU9BLXlWYTZjb0VpOHBOLWR0bjkyNWxlWG1XTmtpQU9MWmNfdVh6S09IdnRvRXNGeTh0ZVM2NTFISlBDbnBBUQ?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Płońsku przewidywane są wyłączenia energii elektrycznej? Sprawdź szczegóły na 11.12",
+     "published": "2026-12-11T17:07:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f36ec0028b5b",
+   "type": "power",
+   "severity": 3,
+   "place": "Przasnysz",
+   "powiat": "przasnyski",
+   "powiat_slug": "przasnyski",
+   "lat": 53.0197,
+   "lon": 20.8815,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-12T04:08:53+00:00",
+   "last_seen": "2026-12-12T05:07:55+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Przasnysz: brak prądu",
+   "snippet": "Brak prądu w Przasnyszu. Gdzie 12.12 mogą być przerwy w dostawie prądu?. Brak prądu w Przasnyszu. Gdzie 12.12 mogą być przerwy w dostawie prądu? &nbsp;&nbsp; Przasnysz Nasze Miasto",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Przasnysz Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUmYtWmZ4RE5lamlBVmFVNVh2dFFFWTdEUnJXY3RMSzd6U2ZjcFNCTHdTMUJScW5OTXJFOFRHdjJiaFpaTWg4bmo1bEg5bVpJVmo2MzRmN3F4N2hqY2YyN2RFemg0Tl9VQi1qUVhqMnFFUmNYNWZHdWxtbGFMTFRucDVjY2xtMWVsSDVSRFdJZEhaRl9ETjNVa24tZkM3VGkwUDdaTERoOVZsOHZINVduYlZKOVVyTFBkSExSR1VjV2NFOEFZRi1UR1YwWlpMQTl3RFByOA?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Przasnyszu może braknąć prądu? Sprawdź najnowsze informacje z 12.12",
+     "published": "2026-12-12T05:07:55+00:00"
+    },
+    {
+     "name": "Przasnysz Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORkJMRFY5ZC1WSlc1bV9ZaXN0TTV2ZzljcDJCMFgtdG44SWpmZ3NHcTdVMTFGSFp5X2ZGMGhIbm5EN0xENFFUUnU4cVBsVjFRc0Y1RkM3Z1czQzI5T1ZhV3dWTWVXR1dhS0Z5R2ZsWTdIOVhCNTYxSXpwRnhrdXVvUGZZOXFkY1ZCSENITGVocWtxdHhacUdoNk5xWHJHNGU3Z3NEbTVqWXlWeC1FTFJSNG1wUTV3UEQ4c0Zr?oc=5",
+     "kind": "media_local",
+     "title": "Brak prądu w Przasnyszu. Gdzie 12.12 mogą być przerwy w dostawie prądu?",
+     "published": "2026-12-12T04:08:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2dd73dd0147a",
+   "type": "power",
+   "severity": 3,
+   "place": "Ostrów Mazowiecka",
+   "powiat": "ostrowski",
+   "powiat_slug": "ostrowski",
+   "lat": 52.8003,
+   "lon": 21.89,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T18:09:08+00:00",
+   "last_seen": "2026-12-11T18:09:08+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Ostrów Mazowiecka: brak prądu",
+   "snippet": "Czy w Ostrowi Mazowieckiej mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 11.12. Czy w Ostrowi Mazowieckiej mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Ostrów Mazowiecka Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa2dzMWhteWhOb05FbTd3ejhDWGpJalM0RmRFNzFwNjdET2RoOEd6dnlMMk5oN3o1eUNnTjhtWlAwc2stV014WXFXY1c0a0xsWHBKUzFMMU53ajM1VFBoUXZRVjBOZlNVM0JYYWx5MHlocFJUUTV2SVNJYXM0eGpjQ285ZTJyLW1rYjNVUGpvZDREMkMzaUVYa2ZCYkF4WHBZR1I4YUF2N1dPeGJ3aE9JZ1NxVXVXb2ZRR2p6Rzh6NzlIVUI4b3JtSXhyV0hhQ0xpdmtxZkhNd28wM2c?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Ostrowi Mazowieckiej mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 11.12",
+     "published": "2026-12-11T18:09:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "84461a07a0d5",
+   "type": "power",
+   "severity": 3,
+   "place": "Ostrów Mazowiecka",
+   "powiat": "ostrowski",
+   "powiat_slug": "ostrowski",
+   "lat": 52.8003,
+   "lon": 21.89,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-12T03:07:09+00:00",
+   "last_seen": "2026-12-12T03:07:09+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Ostrów Mazowiecka: brak prądu",
+   "snippet": "Czy w Ostrowi Mazowieckiej może dojść do zakłóceń w zasilaniu elektrycznym? Sprawdź bieżące dane z 12.12. Czy w Ostrowi Mazowieckiej może dojść do zakłóceń w zasilaniu elektrycznym? Sprawdź bieżące da",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Ostrów Mazowiecka Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY2RJRlRqcXJnS0dmRWZzUUNFNzJnNVdJNDJfa3Nsb0tCUFZZeDUwZWdCeW14NWxHel92dW1UZ1lPakh4TTJob240YVVvT1dlQWtlem90S250Zl9tNGFNVWlfWnQtNFZWLTBuQ1pNOVZWX01tSDBLT1paMVhZWTNnRGJiQ0VNUkpfdHliaFViTHFheHoyYlMxaVlNZTZXLW53NWdabXBXamZQaHZkS1JxM0dmeWcwYU5LSEFGZUd6UEdpanduQkd0U1JzVzRyLWxjaXc?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Ostrowi Mazowieckiej może dojść do zakłóceń w zasilaniu elektrycznym? Sprawdź bieżące dane z 12.12",
+     "published": "2026-12-12T03:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "024460e6c35c",
+   "type": "power",
+   "severity": 3,
+   "place": "Płock",
+   "powiat": "płocki",
+   "powiat_slug": "plocki",
+   "lat": 52.5463,
+   "lon": 19.7065,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T13:05:49+00:00",
+   "last_seen": "2026-12-11T13:05:49+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Płock: brak prądu",
+   "snippet": "Czy w Płocku wystąpią ograniczenia w dostawie prądu? Sprawdź dostępne komunikaty z 11.12. Czy w Płocku wystąpią ograniczenia w dostawie prądu? Sprawdź dostępne komunikaty z 11.12 &nbsp;&nbsp; Płock Na",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Płock Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM1VXd3BpS0hzU2R3N3JXWXVtbEV6dkFhS2QwaUZqTl8tMExXc01aZ2wtRjdxdFVkNE5jTm5NTXhNN3dyeFY3UTRMX0tta0N5T2p2Y21YSVoxT0NpQVNYNVd4N0JIalVPWENwNVFoclk5LXB6cHhKUkV2QkN5bk52TUxRa2lCR2ZMZ1JMdU5NNFFEMVJsbnhhLXdrLXRfbXVlN2JINl9PTjBla2ZvWXZjNmc4bTRUYzBSQzdDRlNEajBjRnN0MHhGdF9ZdFEtQQ?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Płocku wystąpią ograniczenia w dostawie prądu? Sprawdź dostępne komunikaty z 11.12",
+     "published": "2026-12-11T13:05:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2a84543bc8f6",
+   "type": "power",
+   "severity": 3,
+   "place": "Siedlce",
+   "powiat": "siedlecki",
+   "powiat_slug": "siedlecki",
+   "lat": 52.1676,
+   "lon": 22.2902,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-12T07:05:18+00:00",
+   "last_seen": "2026-12-12T07:05:18+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Siedlce: brak prądu",
+   "snippet": "Czy w Siedlcach przewidywane są wyłączenia energii elektrycznej? Sprawdź szczegóły na 12.12. Czy w Siedlcach przewidywane są wyłączenia energii elektrycznej? Sprawdź szczegóły na 12.12 &nbsp;&nbsp; Si",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Siedlce Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVhld1IwcXFyTExMUGhDcGtRdjg3NFZVbXRIbjVVanRsemZOb0VDaW9VdXRERUxvd0M2NEw5X2tKX1RqQkdDV29PV2FVN3NxcVF3dW15YTZCa05FTEpwLVRWdE5hZHlVbGxLYXV6cGxKdVB6OUkzYVlST2YtQnpMNkRCbEY1b0ZROHhQZVNjWDcxYkZhYVNsWWk3RE9lLTB4dTZz?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Siedlcach przewidywane są wyłączenia energii elektrycznej? Sprawdź szczegóły na 12.12",
+     "published": "2026-12-12T07:05:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "181b98589152",
+   "type": "power",
+   "severity": 3,
+   "place": "Białystok",
+   "powiat": "białostocki",
+   "powiat_slug": "bialostocki",
+   "lat": 53.1325,
+   "lon": 23.1688,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T00:26:28+00:00",
+   "last_seen": "2026-12-11T00:26:28+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Białystok: brak prądu",
+   "snippet": "Czy w Białymstoku zapowiedziano przerwy w zasilaniu? Przeczytaj najnowsze komunikaty z 10.12. Czy w Białymstoku zapowiedziano przerwy w zasilaniu? Przeczytaj najnowsze komunikaty z 10.12 &nbsp;&nbsp; ",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Białystok Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNanUzd2pPWTl3TmczOTNNamU3blNIcE5oLVJlaDF0S3h4cGNKSTNnS3NRQl8yT2lKWWVUSnUwYWRubGx3SXh6c3N3VU1kSDRWZjk1TEl0dWU5dGxUc3BnN0pkVFl4aEpKSXp0Nm5Nd3ltR3BKa2xNb25CeUdFNjJhTmY4WndhVnpaOVRxbjFpQUY3ZU05Ml9xeGpMTkoyckRzUDFoZUE3ZEs2MVJwYWZWWTlIYnA3ZzZLM2hhV05SSDBqNnNjSmVReUV4N09HUQ?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Białymstoku zapowiedziano przerwy w zasilaniu? Przeczytaj najnowsze komunikaty z 10.12",
+     "published": "2026-12-11T00:26:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "82a5b6c8f163",
+   "type": "power",
+   "severity": 3,
+   "place": "Białystok",
+   "powiat": "białostocki",
+   "powiat_slug": "bialostocki",
+   "lat": 53.1325,
+   "lon": 23.1688,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-12T03:04:28+00:00",
+   "last_seen": "2026-12-12T03:04:28+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Białystok: brak prądu",
+   "snippet": "Czy w Białymstoku mogą pojawić się braki energii elektrycznej? Sprawdź najświeższe doniesienia z 12.12. Czy w Białymstoku mogą pojawić się braki energii elektrycznej? Sprawdź najświeższe doniesienia z",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Białystok Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM3ZjdE1BeWNXbGRfTWtoaWtGNGlhcjB0MWhUVnYyczY1clJ5VmRJQ1NnUUd5aXZzX2pfMFZVVE9WT2s3dklTcG1xejc5dUtTWXBtR0ZfcFNCVlhtcmptS3FOUXBDb1JRWGVjU3d6cHRYZUVKemI5c1NrTkMxbU5mNjJvUHdkcGczRjMyVi1mdWp5OVJWc0xybmpxUTdpNFQ0d252RTYwOTFCeV9ua25ySTRpc1V6NTFUalpPaw?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Białymstoku mogą pojawić się braki energii elektrycznej? Sprawdź najświeższe doniesienia z 12.12",
+     "published": "2026-12-12T03:04:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f627058a1303",
+   "type": "disaster",
+   "severity": 3,
+   "place": "Olsztyn",
+   "powiat": "olsztyński",
+   "powiat_slug": "olsztynski",
+   "lat": 53.7784,
+   "lon": 20.4801,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T11:39:25+00:00",
+   "last_seen": "2026-12-11T11:39:25+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Olsztyn: klęska żywiołowa",
+   "snippet": "Pożar hali stoczni jachtowej w Olecku. Prokurator wszczął śledztwo. Pożar hali stoczni jachtowej w Olecku. Prokurator wszczął śledztwo &nbsp;&nbsp; Radio Olsztyn",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Radio Olsztyn",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ3IzdjlNVnlzRkZtRjlpTzNkZlp0M1VQX3lPbVpZcnc3TUFTclNjZUg0bWpVeWNGd1NrcE90bkZrR3dyRDZsTk41RFY2WnRfS0dUVm1sbWY2NDNOMndLUFZSek5lNXVpYWFoN1NlTl9HTXlaSFNVdDA5YWw1XzNuZmx1Yk5rMWRiVDlsdlJndG1JX3laYk1uMU02QTY2SW8?oc=5",
+     "kind": "media_local",
+     "title": "Pożar hali stoczni jachtowej w Olecku. Prokurator wszczął śledztwo",
+     "published": "2026-12-11T11:39:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ea461001dde1",
+   "type": "power",
+   "severity": 3,
+   "place": "Elbląg",
+   "powiat": "elbląski",
+   "powiat_slug": "elblaski",
+   "lat": 54.1522,
+   "lon": 19.4088,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T13:05:48+00:00",
+   "last_seen": "2026-12-11T13:05:48+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Elbląg: brak prądu",
+   "snippet": "Czy w Elblągu występuje ryzyko blackoutu? Przejrzyj najnowsze informacje z 11.12. Czy w Elblągu występuje ryzyko blackoutu? Przejrzyj najnowsze informacje z 11.12 &nbsp;&nbsp; Elbląg Nasze Miasto",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Elbląg Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObFlQVXN1cUpBNWF0NzQtY2xSV3lfQjRVZlpBYW4xSUNsd214WHREbGw5aWtSQkxmbTRYQjV3VlpEOFJJRGR5a3NUUDdRX2dNRG9TYldsOUk3Tko2NzlJaTRRRmRORVRHYlNIMU40WVpSb1pzSFNHT1NqQzBqQmw0Z2RPTzBrcW5WbTV6VFdZWG5MdnpFUTVPeUlwQmZJb0dVZk4xa2hubV9vQQ?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Elblągu występuje ryzyko blackoutu? Przejrzyj najnowsze informacje z 11.12",
+     "published": "2026-12-11T13:05:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8dcc5c2fd142",
+   "type": "power",
+   "severity": 3,
+   "place": "Elbląg",
+   "powiat": "elbląski",
+   "powiat_slug": "elblaski",
+   "lat": 54.1522,
+   "lon": 19.4088,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-12T07:04:59+00:00",
+   "last_seen": "2026-12-12T08:05:05+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Elbląg: brak prądu",
+   "snippet": "Czy w Elblągu może dojść do zakłóceń w zasilaniu elektrycznym? Sprawdź bieżące dane z 12.12. Czy w Elblągu może dojść do zakłóceń w zasilaniu elektrycznym? Sprawdź bieżące dane z 12.12 &nbsp;&nbsp; El",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Elbląg Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeEozSUxaM1RtT1JHanRCYjhPSjNpVHBYZklPbWktV19hNlpLTkF4LWRzOVJnM1FTWEJNLXFEM244Vk56cDVWYjFOZ2Joc1NmT0VEcm9OUmdWcklrMUU2Tzh3eGh6SDFIMkxCN0F4dTljdnB5ZzVEYjIxQ3IydjByOEQ3elhVY1dpZkwxc0hjeUgtaGdOaHpCdXAxLU9fMWF1bW9JbjAxXzhCTWJIWWZoTjF0TXVXd3R3anByUTdoR2dBYWo4SE1wcg?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Elblągu może braknąć prądu? Sprawdź dane z 12.12",
+     "published": "2026-12-12T08:05:05+00:00"
+    },
+    {
+     "name": "Elbląg Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3RyY3B4a2ZFZ1h6czRGd1pCWVRDa2l4OHZPZV9nTnNqUnlUei03ajVvRUxIR0VNRlp0QjVJRFJJeVVWVXQ1aml2MEY1QzBiY3FWYnVBa3ppSEJiRzhhajhxOWJGUERqbGFFeDcwUi02eENWQ0l2NVBtRWdGU0xFNlVMMURnWnhDUElvNmtmZ0tDMGp6LUtJNFBadklFMEE?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Elblągu może dojść do zakłóceń w zasilaniu elektrycznym? Sprawdź bieżące dane z 12.12",
+     "published": "2026-12-12T07:04:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d6da87557d3d",
+   "type": "power",
+   "severity": 3,
+   "place": "Szczytno",
+   "powiat": "szczycieński",
+   "powiat_slug": "szczycienski",
+   "lat": 53.563,
+   "lon": 20.987,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T05:06:59+00:00",
+   "last_seen": "2026-12-11T05:53:00+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Szczytno: brak prądu",
+   "snippet": "Czy w Szczytnie mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 11.12. Czy w Szczytnie mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 11.12 &nbsp;&nbsp; ",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Szczytno Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMWY5MDdZTXdjdWVjZ2VOemRhNnc1OERWQkRCdW80UkFwUnlqSFpPUFFlclJuUXAtYnAyanpqbXFJbFZwM0MyRDhYLVZMUllTQnBsSkR2RlVuR25jLVZON0VEcy03NmhSOHNoZUdfMUt3MFNJM2hfQ1AzbUJJVjQ0RmdqTHRzdzZqQUN1eTUzRlFkZ2FBblZGaHNCbl9XZkN4SzcxbzB4U0dEXzBsVThvOWpULW1VcldlMVhETElRM2VkQWxpY1R5R1BrdEJIQVZJelcwS2tQd2VVMHJ6SzJpSy1HY2ZqYnhQWWQ0?oc=5",
+     "kind": "media_local",
+     "title": "Dodatek na prąd, gaz i ogrzewanie. W skali roku to ponad 4000 złotych. Kto może z niego skorzystać? 11.12.2026",
+     "published": "2026-12-11T05:53:00+00:00"
+    },
+    {
+     "name": "Szczytno Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMmo1WGM0X0ZwaUVrckhwZ3JuU05JQm5vOWU5Ykw1d2p2emc0RDlYX3pTQlF5TVl2RGphbW1GajhuVldvR0k5NnNTcnJINFFFUWgxZTB1SkxWYUUycTlfVzQ4VTU3WWRMUlMtU3pVMnk2eXlLQzBEMnpVN0dSd0lDVmItbXY5SE9SYzRhWnhKenlOak1WWS10bllwTmZrR2dOWHBtQkpUaEplLU5rRzYwZDNJNEloZGZDXzBvTWV0Y3d6dGYzX3UwUWpIcw?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Szczytnie mogą nastąpić nieplanowane przerwy w zasilaniu? Poznaj aktualne dane z 11.12",
+     "published": "2026-12-11T05:06:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d6da87557d3d",
+   "type": "power",
+   "severity": 3,
+   "place": "Szczytno",
+   "powiat": "szczycieński",
+   "powiat_slug": "szczycienski",
+   "lat": 53.563,
+   "lon": 20.987,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T19:07:58+00:00",
+   "last_seen": "2026-12-12T00:07:11+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Szczytno: brak prądu",
+   "snippet": "Czy w Szczytnie grożą czasowe wyłączenia prądu? Dowiedz się więcej z informacji z 11.12. Czy w Szczytnie grożą czasowe wyłączenia prądu? Dowiedz się więcej z informacji z 11.12 &nbsp;&nbsp; Szczytno N",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Szczytno Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTjh1N05qcDF2blQzSTBndWlibWExbEtFcHNkSW5lOEVMY3lYVk50c3ZNWkw2ZmJlZ1ZIejZGRUNwZjl1SlNYVnNGS01nTDV0bUF5VFpDNGdqYnAwWmFZMUQtREtqdHF0UHE3ODF0amFnd1daS2RTanRGdllEODc3ZldGaklGck1LRVJSOU9TcGF6RDFxTHhlTWFPZFZJTXhRaGJmbVVaWElmemZCampEY1VGckw1akhW?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Szczytnie może zabraknąć energii elektrycznej? Zobacz najnowszy przegląd informacji z 12.12",
+     "published": "2026-12-12T00:07:11+00:00"
+    },
+    {
+     "name": "Szczytno Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQckJJcXp3ank2dEo2Q05adUUzM2ZUa19jbHFSSGZLZXdLejR2V0QxM2ZIQlUzcHphb1RvWlVwNDNqTV9hdlBjRXVqMnJuMk1XWXZRZXpUMGNmZWZoVUpac1NoVjNaMExyRlRpNW9yNndTWElpU1lUcGZpUUYxREhjOW1aQWR1Si02andjV1JkWVVLV0dQaGRRY3VDaF9UWHVlSlNiTVVLQUVqa2xHUW1yaThMa2ZRUUJ4TE9jWXBxMWdVamluMVNqcXE1R25vRnVKd0ZKRk1n?oc=5",
+     "kind": "media_local",
+     "title": "Czy w Szczytnie grożą czasowe wyłączenia prądu? Dowiedz się więcej z informacji z 11.12",
+     "published": "2026-12-11T19:07:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9846fcf84d9d",
+   "type": "disaster",
+   "severity": 3,
+   "place": "Szczytno",
+   "powiat": "szczycieński",
+   "powiat_slug": "szczycienski",
+   "lat": 53.563,
+   "lon": 20.987,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T10:11:05+00:00",
+   "last_seen": "2026-12-11T10:11:05+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Szczytno: klęska żywiołowa",
+   "snippet": "Potężny pożar w Olecku. Ogień strawił halę produkcyjną. Wielogodzinna walka z żywiołem, rozesłano alert RCB. Potężny pożar w Olecku. Ogień strawił halę produkcyjną. Wielogodzinna walka z żywiołem, roz",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Szczytno Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUl9qeWNGMUg0M1hqZGdzMkhtZkFWR0tMZndnMkVJZHpoZU1MUHdOTmtkY3k5OUpXMlVoUGFSNExFXy16a2FhN2hlWUc0LUpBaU90b2JFRzJTLVF2VmdOWUQweERlODFnUXdHd2JlQWU3TFFkUFRjcFZCMlMtSkFyR0NUenRwZnJtdGhTWjc0OXMyampEMWU2S3ZBQWVXTXEtMm1rRlZCY1lQV1E4aDZpeWhYX0tFc3Bvd2lfU1puNTl0N1FrZXFNbFF1ZGxuUGhZekZVdW5pd0FxLXhxVHNaODhtbWExVGIy?oc=5",
+     "kind": "media_local",
+     "title": "Potężny pożar w Olecku. Ogień strawił halę produkcyjną. Wielogodzinna walka z żywiołem, rozesłano alert RCB",
+     "published": "2026-12-11T10:11:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6d9e7138a39b",
+   "type": "disaster",
+   "severity": 3,
+   "place": "Działdowo",
+   "powiat": "działdowski",
+   "powiat_slug": "dzialdowski",
+   "lat": 53.234,
+   "lon": 20.176,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T10:11:05+00:00",
+   "last_seen": "2026-12-11T10:11:05+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Działdowo: klęska żywiołowa",
+   "snippet": "Potężny pożar w Olecku. Ogień strawił halę produkcyjną. Wielogodzinna walka z żywiołem, rozesłano alert RCB. Potężny pożar w Olecku. Ogień strawił halę produkcyjną. Wielogodzinna walka z żywiołem, roz",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Działdowo Nasze Miasto",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa1ZseC1OLWRzNmk3R3FsTlJ1S0k0WDFiOHN4NGw4YVZxNDB1OXdQQkhPd0xaNHU0U01EVjMwRTNzVU16US02VEdCMXM3ZHlUejFiYUlMVHlLYXBLYlRsdFVqQXFJV1RsS3V0R2tzNVRLT3pBZDVRSkVBT2xJVV9TRkNBb3FLRzVieGlaLUpncTdiZmVzdTVidy1mSUEyeklXYUNoS0JaWEtTUnA4QjBZUWFDWkpSZkc1aVREeENLMmhDRFFKMUplTWtHNFB5bUl6eHZ1aWpoNnU0Q3hYMVd4QVF6dFFYTXJmZUE?oc=5",
+     "kind": "media_local",
+     "title": "Potężny pożar w Olecku. Ogień strawił halę produkcyjną. Wielogodzinna walka z żywiołem, rozesłano alert RCB",
+     "published": "2026-12-11T10:11:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e32d6f015599",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat elbląski",
+   "powiat": "elbląski",
+   "powiat_slug": "elblaski",
+   "lat": 54.1267,
+   "lon": 19.5777,
+   "radius_km": 21.2,
+   "valid_to": "2026-12-13T07:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat elbląski: Intensywne opady śniegu, stopień 1",
+   "snippet": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące przyrost pokrywy śnieżnej o 15 cm do 25 cm. Największych przyrostów pokrywy śnieżnej należy spodziewać",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące pr",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8a444d9803bf",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat lidzbarski",
+   "powiat": "lidzbarski",
+   "powiat_slug": "lidzbarski",
+   "lat": 54.1137,
+   "lon": 20.4076,
+   "radius_km": 17.1,
+   "valid_to": "2026-12-13T07:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat lidzbarski: Intensywne opady śniegu, stopień 1",
+   "snippet": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące przyrost pokrywy śnieżnej o 15 cm do 25 cm. Największych przyrostów pokrywy śnieżnej należy spodziewać",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące pr",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9c292f180c03",
+   "type": "weather",
+   "severity": 2,
+   "place": "m. Olsztyn",
+   "powiat": "Olsztyn",
+   "powiat_slug": "olsztyn",
+   "lat": 53.7817,
+   "lon": 20.4742,
+   "radius_km": 5.3,
+   "valid_to": "2026-12-13T07:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "m. Olsztyn: Intensywne opady śniegu, stopień 1",
+   "snippet": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące przyrost pokrywy śnieżnej o 15 cm do 25 cm. Największych przyrostów pokrywy śnieżnej należy spodziewać",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące pr",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "264804d91cc8",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat bartoszycki",
+   "powiat": "bartoszycki",
+   "powiat_slug": "bartoszycki",
+   "lat": 54.2477,
+   "lon": 20.7578,
+   "radius_km": 20.4,
+   "valid_to": "2026-12-13T07:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat bartoszycki: Intensywne opady śniegu, stopień 1",
+   "snippet": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące przyrost pokrywy śnieżnej o 15 cm do 25 cm. Największych przyrostów pokrywy śnieżnej należy spodziewać",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące pr",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "03f503be6318",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat braniewski",
+   "powiat": "braniewski",
+   "powiat_slug": "braniewski",
+   "lat": 54.2997,
+   "lon": 19.9731,
+   "radius_km": 19.6,
+   "valid_to": "2026-12-13T07:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat braniewski: Intensywne opady śniegu, stopień 1",
+   "snippet": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące przyrost pokrywy śnieżnej o 15 cm do 25 cm. Największych przyrostów pokrywy śnieżnej należy spodziewać",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące pr",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5397dbded693",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat iławski",
+   "powiat": "iławski",
+   "powiat_slug": "ilawski",
+   "lat": 53.6547,
+   "lon": 19.5475,
+   "radius_km": 21.0,
+   "valid_to": "2026-12-13T07:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat iławski: Intensywne opady śniegu, stopień 1",
+   "snippet": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące przyrost pokrywy śnieżnej o 15 cm do 25 cm. Największych przyrostów pokrywy śnieżnej należy spodziewać",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące pr",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e1161168b94e",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat olsztyński",
+   "powiat": "olsztyński",
+   "powiat_slug": "olsztynski",
+   "lat": 53.8076,
+   "lon": 20.5547,
+   "radius_km": 30.0,
+   "valid_to": "2026-12-13T07:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat olsztyński: Intensywne opady śniegu, stopień 1",
+   "snippet": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące przyrost pokrywy śnieżnej o 15 cm do 25 cm. Największych przyrostów pokrywy śnieżnej należy spodziewać",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące pr",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c3ae93f2e663",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat ostródzki",
+   "powiat": "ostródzki",
+   "powiat_slug": "ostrodzki",
+   "lat": 53.7475,
+   "lon": 19.9596,
+   "radius_km": 23.7,
+   "valid_to": "2026-12-13T07:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat ostródzki: Intensywne opady śniegu, stopień 1",
+   "snippet": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące przyrost pokrywy śnieżnej o 15 cm do 25 cm. Największych przyrostów pokrywy śnieżnej należy spodziewać",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące pr",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fe0320923bfc",
+   "type": "weather",
+   "severity": 2,
+   "place": "m. Elbląg",
+   "powiat": "Elbląg",
+   "powiat_slug": "elblag",
+   "lat": 54.1905,
+   "lon": 19.4393,
+   "radius_km": 5.0,
+   "valid_to": "2026-12-13T07:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "m. Elbląg: Intensywne opady śniegu, stopień 1",
+   "snippet": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące przyrost pokrywy śnieżnej o 15 cm do 25 cm. Największych przyrostów pokrywy śnieżnej należy spodziewać",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpią przelotne opady śniegu, okresami o natężeniu umiarkowanym i silnym, miejscami powodujące pr",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "70cb1f5ade16",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat elbląski",
+   "powiat": "elbląski",
+   "powiat_slug": "elblaski",
+   "lat": 54.1267,
+   "lon": 19.5777,
+   "radius_km": 21.2,
+   "valid_to": "2026-12-12T12:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat elbląski: Silny wiatr, stopień 1",
+   "snippet": "Wystąpi dość silny i silny wiatr o prędkości średniej do 45 km/h, w porywach do 80 km/h, z północnego-zachodu i północy.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpi dość silny i silny wiatr o prędkości średniej do 45 km/h, w porywach do 80 km/h, z północneg",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "42e73e6d50e0",
+   "type": "weather",
+   "severity": 2,
+   "place": "powiat braniewski",
+   "powiat": "braniewski",
+   "powiat_slug": "braniewski",
+   "lat": 54.2997,
+   "lon": 19.9731,
+   "radius_km": 19.6,
+   "valid_to": "2026-12-12T12:00:00+01:00",
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "powiat braniewski: Silny wiatr, stopień 1",
+   "snippet": "Wystąpi dość silny i silny wiatr o prędkości średniej do 45 km/h, w porywach do 80 km/h, z północnego-zachodu i północy.",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia meteo",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "Wystąpi dość silny i silny wiatr o prędkości średniej do 45 km/h, w porywach do 80 km/h, z północneg",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad3df3d3ace4",
+   "type": "disaster",
+   "severity": 2,
+   "place": "woj. podlaskie",
+   "powiat": "podlaskie",
+   "powiat_slug": "podlaskie",
+   "lat": 53.2,
+   "lon": 22.9,
+   "radius_km": 60.0,
+   "valid_to": null,
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "woj. podlaskie: Susza hydrologiczna, stopień -1",
+   "snippet": "podlaskie, Bug, susza hydrologiczna",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia hydro",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "podlaskie, Bug, susza hydrologiczna",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4e068e972551",
+   "type": "disaster",
+   "severity": 2,
+   "place": "Elbląg",
+   "powiat": "elbląski",
+   "powiat_slug": "elblaski",
+   "lat": 54.1522,
+   "lon": 19.4088,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-12T08:39:09.696327+00:00",
+   "last_seen": "2026-12-12T08:39:09.696327+00:00",
+   "credibility": 100,
+   "verdict": "confirmed",
+   "attribution_claimed": false,
+   "summary": "Elbląg: Gwałtowne wzrosty stanów wody, stopień 1",
+   "snippet": "warmińsko-mazurskie, Zalew Wiślany, Elbląg, Zlewnia Zalewu Wiślanego do Nogatu, gwałtowne wzrosty stanów wody",
+   "reasons": [
+    "Potwierdzone w oficjalnym źródle"
+   ],
+   "sources": [
+    {
+     "name": "IMGW-PIB ostrzeżenia hydro",
+     "url": "https://meteo.imgw.pl/",
+     "kind": "official",
+     "title": "warmińsko-mazurskie, Zalew Wiślany, Elbląg, Zlewnia Zalewu Wiślanego do Nogatu, gwałtowne wzrosty st",
+     "published": "2026-12-12T08:39:09.696327+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dae11374019c",
+   "type": "disaster",
+   "severity": 2,
+   "place": "Mława",
+   "powiat": "mławski",
+   "powiat_slug": "mlawski",
+   "lat": 53.1126,
+   "lon": 20.3841,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T04:33:50+00:00",
+   "last_seen": "2026-12-11T06:12:36+00:00",
+   "credibility": 84,
+   "verdict": "likely",
+   "attribution_claimed": false,
+   "summary": "Mława: klęska żywiołowa",
+   "snippet": "Pożar domu w Mławie. Policjantki uratowały 70-letnią kobietę. Pożar domu w Mławie. Policjantki uratowały 70-letnią kobietę &nbsp;&nbsp; CoZaDzien.pl",
+   "reasons": [
+    "2 niezależnych źródeł"
+   ],
+   "sources": [
+    {
+     "name": "Codziennik mławski",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkLUJ6eUJmbHk0Mm5PcXNuaVZkcmcyQ3JpdWVnRGV5R0RNQld4Z05FT2dLYTRRS0J5RXpPVmJseUJ0SG1pOFd1SHNHcGk4OUhWclh3WFozalpxTjBLWWNCdjNXeW9MbjRxN3lKeG5VTHllZ25mZWdFUTNn?oc=5",
+     "kind": "media_local",
+     "title": "Pożar na Turystycznej [FOTO,FILM]",
+     "published": "2026-12-11T06:12:36+00:00"
+    },
+    {
+     "name": "CoZaDzien.pl",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeG9VTnVsMGdubWRSRFVzVkQ3WWNlVllNRGRWQmJ4aUp3dU94dGppS3pxemhJbEJkUUlfT2FiM2pxbngzNmtNSGd6OHlzVVVxaFRFZVZ2NDR3djF3a0YyWGJRcGpUMk5KVU9KcmJuLUNpaGhNbzNrRVFjRkJIWUhiSjFySHJUblNBU3g0dWdBYkpNb0czQUU2ZFFWRm5ENl81SmNxenVNMA?oc=5",
+     "kind": "media_local",
+     "title": "Pożar domu w Mławie. Policjantki uratowały 70-letnią kobietę",
+     "published": "2026-12-11T04:33:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "da618677f572",
+   "type": "disaster",
+   "severity": 2,
+   "place": "Iława",
+   "powiat": "iławski",
+   "powiat_slug": "ilawski",
+   "lat": 53.596,
+   "lon": 19.568,
+   "radius_km": 0.0,
+   "valid_to": null,
+   "first_seen": "2026-12-11T12:14:00+00:00",
+   "last_seen": "2026-12-11T12:14:00+00:00",
+   "credibility": 60,
+   "verdict": "unverified",
+   "attribution_claimed": false,
+   "summary": "Iława: klęska żywiołowa",
+   "snippet": "20 ratowników gasiło pożar domu w Dziarnach. Strażacy podsumowują akcję. 20 ratowników gasiło pożar domu w Dziarnach. Strażacy podsumowują akcję &nbsp;&nbsp; Info Iława",
+   "reasons": [
+    "Tylko 1 niezależne źródło"
+   ],
+   "sources": [
+    {
+     "name": "Info Iława",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzd0WUJOU2pJYkw1UXdsQzZqc3NkV3puRjFTUjBXU1NlWmQxajk3QnhnVkdJbUN0UjJ5bE9SblV3Ni1nNjg1aHA0MGJCS01GZXpuTXNwVWttRFI1SElsQm00c3pVVS10X1BsNThYNEdJQ1Q4eThOSGQ3aG45S0pUQjcwN2lYXzdjek9EeUlUekF5NldMLUxOdmlLTjVFSmZBcGRoWE01ZlNrNzlXTUdhNXFLd0d1T3haQ3c?oc=5",
+     "kind": "media_local",
+     "title": "20 ratowników gasiło pożar domu w Dziarnach. Strażacy podsumowują akcję",
+     "published": "2026-12-11T12:14:00+00:00"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "weather": "good",
+  "disaster": "partial",
+  "power": "partial",
+  "water": "partial",
+  "infrastructure": "weak",
+  "epidemic": "weak",
+  "unrest": "weak",
+  "shortage": "weak",
+  "power_live": false
+ },
+ "source_status": {
+  "imgw_meteo": "ok (11)",
+  "imgw_hydro": "ok (2)",
+  "google_news": "ok (151)",
+  "energa_biezace": "wyłączone",
+  "pge_bialystok": "wyłączone",
+  "shelters": "bez zmian (26078 punktów, stan 2026-11-10)",
+  "poi": "bez zmian (pharmacy: 2639, fuel: 1812, hospital: 220, school: 3614, bridge: 1106, military: 266)"
+ },
+ "labels": {
+  "power": "brak prądu",
+  "water": "awaria wody",
+  "weather": "zagrożenie pogodowe",
+  "disaster": "klęska żywiołowa",
+  "infrastructure": "awaria infrastruktury",
+  "epidemic": "zagrożenie epidemiologiczne",
+  "unrest": "niepokoje",
+  "shortage": "braki w sklepach",
+  "sabotage": "podejrzenie sabotażu",
+  "other": "zdarzenie"
+ }
+}
