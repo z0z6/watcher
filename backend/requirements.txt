@@ -1,5 +1,7 @@
-pyyaml>=6.0
-feedparser>=6.0
-requests>=2.32
-anthropic>=0.40
-pytest>=8.0
+# Górne granice wersji: nowa wersja główna zależności nie wejdzie do produkcyjnego workflow bez sprawdzenia.
+pyyaml>=6.0,<7
+feedparser>=6.0,<7
+requests>=2.32,<3
+anthropic>=0.40,<3
+defusedxml>=0.7,<1
+pytest>=8.0,<10

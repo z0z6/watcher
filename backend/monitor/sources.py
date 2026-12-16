@@ -2,13 +2,13 @@ from __future__ import annotations
 import re
 import sys
 import time
-import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from time import mktime
 from urllib.parse import urlencode
 from zoneinfo import ZoneInfo
 
 import requests
+from defusedxml import ElementTree as ET   # XML z zewnątrz: bez encji zewnętrznych i "billion laughs"
 
 from .geo import WOJ_PLACES, Gazetteer, Powiaty, norm
 from .models import Claim, RawItem
@@ -125,24 +125,40 @@ def fetch_imgw_hydro(src, gaz, powiaty, now) -> list[Claim]:
 
 # ---------- wiadomości: Google News RSS (jeden adapter dla wielu lokalnych mediów) ----------
 
+def _get_feed(url: str, timeout: int = 20):
+    """RSS przez requests (z limitem czasu), a nie feedparser.parse(url): feedparser pobiera bez timeoutu,
+    więc jeden zawieszony serwer potrafił zablokować cały workflow."""
+    import feedparser
+    r = requests.get(url, headers=UA, timeout=timeout)
+    if r.status_code >= 400:
+        raise requests.HTTPError(f"HTTP {r.status_code}")
+    return feedparser.parse(r.content)
+
+
 def _clean(html: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or "")).strip()
 
 
-def fetch_google_news(src, gaz: Gazetteer, now) -> list[RawItem]:
-    import feedparser
+def fetch_google_news(src, gaz: Gazetteer, now, session_get=None) -> list[RawItem]:
+    get = session_get or _get_feed
     topics = src.get("topics", "prąd OR woda OR pożar OR wichura OR zamieszki OR awaria")
     when = src.get("when", "2d")
     trusted = set(src.get("trusted_domains", []))
     queries = [f'"{p.name}" ({topics}) when:{when}' for p in gaz.query_places]
     queries += [f"{q} when:{when}" for q in src.get("region_queries", []) + src.get("national_queries", [])]
-    items, seen = [], set()
+    items, seen, failed = [], set(), 0
     for i, q in enumerate(queries):
+        if i:
+            time.sleep(0.7)   # grzeczność wobec serwera
         url = "https://news.google.com/rss/search?" + urlencode(
             {"q": q, "hl": "pl", "gl": "PL", "ceid": "PL:pl"})
-        d = feedparser.parse(url, request_headers=UA)
-        if i == 0 and not d.entries and d.get("bozo") and d.get("status", 200) >= 400:
-            raise RuntimeError(f"Google News HTTP {d.get('status')}")
+        try:
+            d = get(url)
+        except requests.RequestException as ex:
+            failed += 1
+            if i == 0 or failed >= 3:         # blokada/limit: nie męczymy serwera kolejnymi zapytaniami
+                raise RuntimeError(f"Google News: {ex}") from None
+            continue
         for e in d.entries[:12]:
             link = e.get("link", "")
             if link in seen:
@@ -156,15 +172,13 @@ def fetch_google_news(src, gaz: Gazetteer, now) -> list[RawItem]:
             kind = "media_national" if any(domain.endswith(t) for t in trusted) else "media_local"
             items.append(RawItem(domain or publisher, publisher, kind, link,
                                  f"{title}. {_clean(e.get('summary', ''))}", pub, title))
-        time.sleep(0.7)   # grzeczność wobec serwera
     return items
 
 
 # ---------- RSS i XML operatora ----------
 
 def fetch_rss(src, gaz, now) -> list[RawItem]:
-    import feedparser
-    d = feedparser.parse(src["url"], request_headers=UA)
+    d = _get_feed(src["url"])
     out = []
     for e in d.entries[:60]:
         ts = e.get("published_parsed") or e.get("updated_parsed")

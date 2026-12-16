@@ -60,9 +60,12 @@ class PoiSet {
     if (all == null) return const [];
     final out = [for (final p in all) if (p.lat >= south && p.lat <= north && p.lon >= west && p.lon <= east) p];
     if (out.length <= limit) return out;
+    // Odległość liczona raz na obiekt (wcześniej haversine w komparatorze: ~2·n·log n wywołań przy każdym
+    // przesunięciu mapy - przy szkołach to kilkadziesiąt tysięcy obliczeń trygonometrycznych na klatkę).
     final cLat = (south + north) / 2, cLon = (west + east) / 2;
-    out.sort((a, b) => haversineKm(cLat, cLon, a.lat, a.lon).compareTo(haversineKm(cLat, cLon, b.lat, b.lon)));
-    return out.sublist(0, limit);
+    final d = [for (final p in out) haversineKm(cLat, cLon, p.lat, p.lon)];
+    final idx = List<int>.generate(out.length, (i) => i)..sort((a, b) => d[a].compareTo(d[b]));
+    return [for (final i in idx.take(limit)) out[i]];
   }
 }
 

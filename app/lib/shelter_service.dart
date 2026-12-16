@@ -4,6 +4,8 @@ import 'package:flutter/foundation.dart' show compute;
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
+import 'feed_service.dart' show checkedFeedUri;
+
 import 'shelters.dart';
 
 /// Pobiera shelters.json z gałęzi data (obok feed.json) i trzyma kopię w pamięci telefonu,
@@ -14,7 +16,7 @@ class ShelterService {
     return File('${dir.path}/shelters.json');
   }
 
-  static Uri urlFor(String feedUrl) => Uri.parse(feedUrl).resolve('shelters.json');
+  static Uri urlFor(String feedUrl) => checkedFeedUri(feedUrl).resolve('shelters.json');
 
   static Future<ShelterSet?> cached() async {
     try {
@@ -34,7 +36,7 @@ class ShelterService {
         return null; // kopia świeża
       }
       final r = await http.get(urlFor(feedUrl)).timeout(const Duration(seconds: 60));
-      if (r.statusCode != 200) return null;
+      if (r.statusCode != 200 || r.bodyBytes.length > 40 * 1024 * 1024) return null;
       final body = r.body;
       final set = await compute(parseShelters, body); // walidacja przed zapisem
       await f.writeAsString(body);

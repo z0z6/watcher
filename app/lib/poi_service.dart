@@ -4,6 +4,8 @@ import 'package:flutter/foundation.dart' show compute;
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
+import 'feed_service.dart' show checkedFeedUri;
+
 import 'poi.dart';
 
 /// poi.json (obiekty z OSM) obok feed.json; kopia w pamięci telefonu, odświeżana najwyżej raz na 24 h.
@@ -13,7 +15,7 @@ class PoiService {
     return File('${dir.path}/poi.json');
   }
 
-  static Uri urlFor(String feedUrl) => Uri.parse(feedUrl).resolve('poi.json');
+  static Uri urlFor(String feedUrl) => checkedFeedUri(feedUrl).resolve('poi.json');
 
   static Future<PoiSet?> cached() async {
     try {
@@ -32,7 +34,7 @@ class PoiService {
         return null;
       }
       final r = await http.get(urlFor(feedUrl)).timeout(const Duration(seconds: 60));
-      if (r.statusCode != 200) return null;
+      if (r.statusCode != 200 || r.bodyBytes.length > 40 * 1024 * 1024) return null;
       final set = await compute(parsePoi, r.body); // walidacja przed zapisem
       await f.writeAsString(r.body);
       return set;

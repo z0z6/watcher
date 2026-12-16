@@ -18,8 +18,8 @@ class FeedSource {
   }
 
   factory FeedSource.fromJson(Map<String, dynamic> j) => FeedSource(
-        j['name'] ?? '', j['kind'] ?? '', j['url'] ?? '', j['title'] ?? '',
-        j['published'] == null ? null : DateTime.tryParse(j['published']),
+        '${j['name'] ?? ''}', '${j['kind'] ?? ''}', '${j['url'] ?? ''}', '${j['title'] ?? ''}',
+        j['published'] is String ? DateTime.tryParse(j['published']) : null,
       );
 }
 
@@ -53,8 +53,10 @@ class FeedEvent {
         validTo: j['valid_to'] == null ? null : DateTime.parse(j['valid_to']),
         attribution: j['attribution_claimed'] == true,
         reasons: List<String>.from(j['reasons'] ?? []),
-        sources: ((j['sources'] ?? []) as List)
-            .map((s) => FeedSource.fromJson(Map<String, dynamic>.from(s))).toList(),
+        sources: [
+          for (final s in (j['sources'] is List ? j['sources'] as List : const []))
+            if (s is Map) FeedSource.fromJson(Map<String, dynamic>.from(s)),
+        ],
       );
 }
 
@@ -66,10 +68,20 @@ class Feed {
 
   factory Feed.fromJson(Map<String, dynamic> j) => Feed(
         DateTime.parse(j['generated_at']),
-        ((j['events'] ?? []) as List)
-            .map((e) => FeedEvent.fromJson(Map<String, dynamic>.from(e))).toList(),
+        _parseEvents(j['events']),
         Map<String, dynamic>.from(j['coverage'] ?? {}),
       );
+}
+
+/// Jedno uszkodzone zdarzenie (brak pola, zły typ) nie może wyłączyć całego feedu - pomijamy je.
+List<FeedEvent> _parseEvents(dynamic raw) {
+  final out = <FeedEvent>[];
+  for (final e in (raw is List ? raw : const [])) {
+    try {
+      out.add(FeedEvent.fromJson(Map<String, dynamic>.from(e as Map)));
+    } catch (_) {}
+  }
+  return out;
 }
 
 class Pin {

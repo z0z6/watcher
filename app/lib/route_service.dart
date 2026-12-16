@@ -18,7 +18,7 @@ class RouteService {
     http.Response r;
     try {
       r = await http
-          .get(routeUri(m, lat1, lon1, lat2, lon2), headers: {'User-Agent': 'WatchPL/0.5 (osobista aplikacja Android)'})
+          .get(routeUri(m, lat1, lon1, lat2, lon2), headers: {'User-Agent': 'WatchPL/0.6 (osobista aplikacja; github.com/z0z6/watcher)'})
           .timeout(const Duration(seconds: 25));
     } on TimeoutException {
       throw const RouteException('Usługa tras nie odpowiada. Spróbuj ponownie za chwilę.');
