@@ -10,7 +10,7 @@ infrastruktura (banki, urzędy, łączność), epidemie, niepokoje, braki w skle
 
 ## Jak to działa
 ```
-GH Actions (cron co 10 min)           Aplikacja Android
+GH Actions (cron co 15 min)           Aplikacja Android / Windows / Linux
  IMGW (ostrzeżenia, strukturalne)      pobiera feed.json
  + wiadomości (Google News RSS)        filtruje LOKALNIE: GPS + punkty (dom, praca)
  -> ekstrakcja (LLM lub reguły)        lista + mapa (OpenStreetMap)
@@ -50,10 +50,29 @@ trafiają na listę, ale nie na mapę.
 2. *Settings -> Secrets and variables -> Actions*: `ANTHROPIC_API_KEY` (opcjonalnie; bez niego ekstrakcja
    regułowa, mniej dokładna dla wiadomości), `NTFY_PREFIX` (opcjonalnie).
 3. *Actions -> feed -> Run workflow*: najpierw `probe = 1`, potem `demo = 1` (dane demonstracyjne).
-4. *Actions -> build-apk*, pobierz `watchpl-apk`, zainstaluj.
+4. *Actions -> build -> Run workflow* (albo tag `v0.2.0`, który publikuje wydanie): artefakty `watchpl-android` (.apk),
+   `watchpl-windows` (instalator `WatchPL-…-setup.exe` i wersja przenośna `.zip`), `watchpl-linux` (`.AppImage`).
 5. Adres feedu jest wpisany na stałe w `app/lib/models.dart` (`defaultFeedUrl`) - zmień go na własne repozytorium
    przed budowaniem. Można go też nadpisać w Ustawienia -> Źródło danych. Najpierw otwórz ten adres w przeglądarce telefonu - ma pokazać JSON. Repozytorium musi być publiczne.
 6. Zakładka Miejsca: dodaj dom i pracę.
+
+## Wersje na komputer (Windows, Linux)
+Ten sam kod Fluttera budowany jako aplikacja desktopowa. Różnice względem Androida: brak pracy w tle (WorkManager jest
+tylko na Androidzie) - alerty są sprawdzane co 3 minuty, gdy okno jest otwarte; powiadomienia systemowe działają na
+Linuksie (D-Bus), na Windows zostają banery w aplikacji. Lokalizacja: Windows - usługa lokalizacji systemu, Linux -
+GeoClue (jeśli brak, działają tylko punkty z zakładki Miejsca). Instalator Windows nie wymaga uprawnień administratora;
+pliki nie są podpisane certyfikatem, więc SmartScreen pokaże ostrzeżenie (Więcej informacji -> Uruchom mimo to).
+AppImage: `chmod +x WatchPL-*.AppImage` i uruchom.
+
+## Podpis APK (aktualizacje bez odinstalowania)
+Bez własnego klucza każdy build z GitHub Actions jest podpisany innym kluczem debug, więc Android odmówi instalacji
+"na" poprzednią wersję (trzeba odinstalować, tracąc punkty i ustawienia). Jednorazowo:
+```
+keytool -genkeypair -v -keystore watchpl.jks -alias watchpl -keyalg RSA -keysize 4096 -validity 10000
+base64 -w0 watchpl.jks   # wynik -> sekret ANDROID_KEYSTORE_BASE64
+```
+Sekrety repozytorium: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` (np. `watchpl`),
+opcjonalnie `ANDROID_KEY_PASSWORD`. Plik `.jks` trzymaj poza repozytorium - jego utrata = koniec aktualizacji.
 
 ## Świeżość i weryfikacja (agent AI)
 1. **Twarda świeżość** (`max_age_hours` w `sources.yaml`, domyślnie 36 h): pozycje starsze albo bez daty odpadają

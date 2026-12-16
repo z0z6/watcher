@@ -1,7 +1,7 @@
 name: watchpl
 description: Lokalny monitor zdarzeń z filtrem wiarygodności i lokalizacji.
 publish_to: none
-version: 0.1.0+1
+version: 0.2.0+2
 
 environment:
   sdk: ">=3.3.0 <4.0.0"
@@ -13,6 +13,7 @@ dependencies:
   http: ^1.2.2
   shared_preferences: ^2.3.2
   geolocator: ^13.0.1
+  geolocator_linux: ">=0.2.0 <0.4.0"   # lokalizacja w wersji na Linuksa (GeoClue); geolocator 13 jej nie dołącza
   flutter_local_notifications: ^17.2.3
   workmanager: ^0.10.10
   flutter_map: ^7.0.2

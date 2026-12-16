@@ -498,3 +498,94 @@ def test_poi_demo_and_run_status(tmp_path):
     assert poimod.demo_poi(tmp_path, NOW, GAZ.places).startswith("demo")
     doc = _json.loads((tmp_path / "poi.json").read_text(encoding="utf-8"))
     assert set(doc["cats"]) == set(poimod.CATEGORIES) and doc["demo"] is True
+
+
+# ---------- audyt 2026-12: wydajność i odporność ----------
+
+def test_poi_retry_fetches_only_failed_category(tmp_path):
+    import requests as rq
+
+    class R:
+        status_code = 200
+
+        def __init__(self, els):
+            self._els = els
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"elements": self._els}
+
+    class S:
+        def __init__(self, fail_school):
+            self.fail_school, self.queries = fail_school, []
+
+        def post(self, url, data=None, **k):
+            q = data["data"]
+            self.queries.append(q)
+            if self.fail_school and '"school"' in q:
+                raise rq.ConnectionError("timeout")
+            return R([node(53.0, 21.0, name="X")])
+
+    s1 = S(fail_school=True)
+    msg = poimod.refresh(tmp_path, NOW, POW, s1, sleep=lambda s: None)
+    assert "błędy: school" in msg
+    s2 = S(fail_school=False)
+    poimod.refresh(tmp_path, NOW + timedelta(hours=7), POW, s2, sleep=lambda s: None)
+    assert s2.queries and all('"school"' in q for q in s2.queries)          # tylko szkoły, reszta zostaje
+    assert len(s2.queries) == poimod.SPLIT["school"]                         # w pasach, nie jednym zapytaniem
+    doc = _json.loads((tmp_path / "poi.json").read_text(encoding="utf-8"))
+    assert not doc["errors"] and doc["cats"]["school"]["n"] == 1             # duplikat z granicy pasów usunięty
+
+
+def test_google_news_skips_single_failure_and_stops_on_block(monkeypatch):
+    import requests as rq
+    from monitor import sources
+
+    monkeypatch.setattr(sources.time, "sleep", lambda s: None)
+
+    class D:
+        entries = []
+
+    calls = []
+
+    def flaky(url):
+        calls.append(url)
+        if len(calls) == 2:
+            raise rq.Timeout("slow")
+        return D()
+
+    src = {"region_queries": [], "national_queries": []}
+    assert sources.fetch_google_news(src, GAZ, NOW, session_get=flaky) == []
+    assert len(calls) == len(GAZ.query_places)                 # jeden timeout nie przerywa całości
+
+    def blocked(url):
+        raise rq.HTTPError("HTTP 429")
+
+    import pytest
+    with pytest.raises(RuntimeError):
+        sources.fetch_google_news(src, GAZ, NOW, session_get=blocked)
+
+
+def test_llm_bad_batch_falls_back_to_rules_without_losing_others():
+    from monitor.extract import llm_extract
+
+    texts = [f"W Mławie brak prądu, awaria nr {i}" for i in range(25)]
+    items = [item(f"s{i}", "media_local", t) for i, t in enumerate(texts)]
+
+    class Msg:
+        def __init__(self, text):
+            self.content = [type("B", (), {"text": text})()]
+
+    class Client:
+        n = 0
+
+        class messages:
+            pass
+
+    replies = iter(['[{"i": 0, "place": "Mława", "type": "power", "severity": 3, "current": true}]', "to nie JSON"])
+    Client.messages.create = staticmethod(lambda **k: Msg(next(replies)))
+    claims = llm_extract(items, GAZ, Client, "m", NOW)
+    assert any(c.item.source_id == "s0" for c in claims)              # paczka 1 z modelu
+    assert sum(c.item.source_id in {f"s{i}" for i in range(20, 25)} for c in claims) == 5   # paczka 2 regułami

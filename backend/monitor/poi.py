@@ -116,8 +116,18 @@ def build_category(cat: str, elements: list[dict]) -> dict:
     return {"n": len(cols["lat"]), **cols}
 
 
-def _fetch(cat: str, bbox, session, sleep) -> list[dict]:
-    q = build_query(cat, bbox)
+# Kategorie gęste dzielimy na pasy południkowe: jedno zapytanie o wszystkie szkoły NE Polski regularnie
+# przekraczało limit czasu Overpass (status "błędy: school" w feedzie i ponowne pobieranie wszystkiego co 6 h).
+SPLIT = {"school": 3, "pharmacy": 2}
+
+
+def _strips(bbox, n: int):
+    la0, la1, lo0, lo1 = bbox
+    step = (lo1 - lo0) / n
+    return [(la0, la1, lo0 + i * step, lo0 + (i + 1) * step) for i in range(n)]
+
+
+def _fetch_one(q: str, session, sleep) -> list[dict]:
     last: Exception | None = None
     for attempt in range(3):
         url = ENDPOINTS[attempt % len(ENDPOINTS)]       # przy 429/5xx przełączamy lustro
@@ -132,8 +142,26 @@ def _fetch(cat: str, bbox, session, sleep) -> list[dict]:
             return js.get("elements", [])
         except (requests.RequestException, ValueError) as ex:
             last = ex
-            sleep(10)
-    raise RuntimeError(f"{cat}: {type(last).__name__}: {str(last)[:100]}")
+            if attempt < 2:
+                sleep(10)
+    raise RuntimeError(f"{type(last).__name__}: {str(last)[:100]}")
+
+
+def _fetch(cat: str, bbox, session, sleep) -> list[dict]:
+    out, seen = [], set()
+    for i, part in enumerate(_strips(bbox, SPLIT.get(cat, 1))):
+        if i:
+            sleep(3)
+        try:
+            els = _fetch_one(build_query(cat, part), session, sleep)
+        except RuntimeError as ex:
+            raise RuntimeError(f"{cat}: {ex}") from None
+        for el in els:                                  # obiekt na granicy pasów wraca dwa razy
+            k = (el.get("type"), el.get("id"))
+            if k[1] is None or k not in seen:
+                seen.add(k)
+                out.append(el)
+    return out
 
 
 def _stored(out: Path) -> dict | None:
@@ -146,28 +174,37 @@ def _stored(out: Path) -> dict | None:
 
 def refresh(out: Path, now: datetime, powiaty: Powiaty, session=requests, sleep=time.sleep, max_age_days: int = 7,
             retry_after_hours: int = 6) -> str:
+    """Pobiera tylko kategorie nieaktualne (starsze niż max_age_days) albo te, które ostatnio się nie udały.
+    Wcześniej błąd jednej kategorii powodował ponowne pobieranie wszystkich sześciu co 6 h."""
     old = _stored(out)
-    if (old and not old.get("demo") and set(CATEGORIES) <= set(old.get("cats", {}))
-            and not old.get("errors") and datetime.fromisoformat(old["fetched_at"]) > now - timedelta(days=max_age_days)):
-        return "bez zmian (" + ", ".join(f"{c}: {old['cats'][c]['n']}" for c in CATEGORIES) + ")"
-    if (old and not old.get("demo") and old.get("errors")
-            and datetime.fromisoformat(old["fetched_at"]) > now - timedelta(hours=retry_after_hours)):
+    real = old if old and not old.get("demo") else None
+    cats = dict(real.get("cats", {})) if real else {}
+
+    def stamp(c: str) -> datetime:
+        return datetime.fromisoformat(cats[c].get("at") or real["fetched_at"])
+
+    failed = dict(real.get("errors") or {}) if real else {}
+    due = [c for c in CATEGORIES if c not in cats or stamp(c) <= now - timedelta(days=max_age_days)]
+    todo = [c for c in CATEGORIES if c in due or c in failed]
+    if not todo:
+        return "bez zmian (" + ", ".join(f"{c}: {cats[c]['n']}" for c in CATEGORIES) + ")"
+    last_try = datetime.fromisoformat(real.get("attempted_at") or real["fetched_at"]) if real else None
+    if failed and last_try and last_try > now - timedelta(hours=retry_after_hours):
         # po błędach nie ponawiamy co 15 minut: publiczny Overpass jest wspólnym zasobem
-        return f"ponowna próba po {retry_after_hours} h od ostatniej (błędy: {', '.join(old['errors'])})"
+        return f"ponowna próba po {retry_after_hours} h od ostatniej (błędy: {', '.join(failed)})"
     bbox = region_bbox(powiaty)
-    cats = dict((old or {}).get("cats", {})) if not (old or {}).get("demo") else {}
     errors: dict[str, str] = {}
-    for i, cat in enumerate(CATEGORIES):
+    for i, cat in enumerate(todo):
         if i:
             sleep(5)                                    # grzeczność wobec publicznego Overpass
         try:
-            cats[cat] = build_category(cat, _fetch(cat, bbox, session, sleep))
+            cats[cat] = {**build_category(cat, _fetch(cat, bbox, session, sleep)), "at": now.isoformat()}
         except Exception as ex:  # noqa: BLE001
             errors[cat] = str(ex)[:140]
     if not cats:
         raise RuntimeError("; ".join(errors.values()) or "brak danych")
     doc = {"source": "OpenStreetMap (Overpass API)", "license": "ODbL, (c) autorzy OpenStreetMap",
-           "fetched_at": now.isoformat(), "errors": errors, "cats": cats}
+           "fetched_at": now.isoformat(), "attempted_at": now.isoformat(), "errors": errors, "cats": cats}
     (out / "poi.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     summary = ", ".join(f"{c}: {cats[c]['n']}" for c in CATEGORIES if c in cats)
     return f"ok ({summary})" + (f"; błędy: {', '.join(errors)}" if errors else "")

@@ -126,7 +126,7 @@ def main() -> None:
             "source_status": status, "labels": LABEL}
     notify(events, state)
     (out / "state.json").write_text(json.dumps(state), encoding="utf-8")
-    (out / "feed.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / "feed.json").write_text(json.dumps(feed, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"events={len(events)} status={status}")
 
 

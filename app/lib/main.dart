@@ -14,6 +14,7 @@ import 'feed_service.dart';
 import 'geo.dart';
 import 'models.dart';
 import 'notifier.dart';
+import 'platform.dart';
 import 'poi.dart';
 import 'poi_service.dart';
 import 'relevance.dart';
@@ -28,15 +29,17 @@ import 'store.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Notifier.init(askPermission: true);
-  try {
-    await Workmanager().initialize(callbackDispatcher);
-    await Workmanager().registerPeriodicTask(
-      'watchpl-poll', 'watchpl-poll',
-      frequency: const Duration(minutes: 15),
-      existingWorkPolicy: ExistingPeriodicWorkPolicy.update,
-      constraints: Constraints(networkType: NetworkType.connected),
-    );
-  } catch (_) {}
+  if (isAndroid) {   // WorkManager istnieje tylko na Androidzie; na desktopie aplikacja odświeża się, gdy jest otwarta
+    try {
+      await Workmanager().initialize(callbackDispatcher);
+      await Workmanager().registerPeriodicTask(
+        'watchpl-poll', 'watchpl-poll',
+        frequency: const Duration(minutes: 15),
+        existingWorkPolicy: ExistingPeriodicWorkPolicy.update,
+        constraints: Constraints(networkType: NetworkType.connected),
+      );
+    } catch (_) {}
+  }
   runApp(const WatchApp());
 }
 
@@ -106,8 +109,13 @@ String fmtDate(DateTime t) {
 
 // ---------- stan aplikacji ----------
 
-class AppState extends ChangeNotifier {
+class AppState extends ChangeNotifier with WidgetsBindingObserver {
   Settings settings = Settings();
+  /// Motyw osobno: korzeń aplikacji (CupertinoApp) przebudowuje się tylko przy zmianie motywu,
+  /// a nie przy każdym odświeżeniu danych, tyknięciu zegara czy banerze.
+  final theme = ValueNotifier<int>(0);
+  Future<void>? _inFlight;
+  DateTime _lastRefresh = DateTime.fromMillisecondsSinceEpoch(0);
   Feed? feed;
   LatLon? pos;
   LatLon? focus;                         // "Pokaż na mapie"
@@ -127,7 +135,9 @@ class AppState extends ChangeNotifier {
   bool isFresh(String id) => (fresh[id]?.isAfter(DateTime.now())) ?? false;
 
   Future<void> init() async {
+    WidgetsBinding.instance.addObserver(this);
     settings = await Store.loadSettings();
+    theme.value = settings.theme;
     feed = await FeedService.cached();
     pos = await Store.loadLastPos();
     seen = await Store.loadSeen();
@@ -145,25 +155,52 @@ class AppState extends ChangeNotifier {
       fresh.removeWhere((_, until) => until.isBefore(n));
       if (before != fresh.length) notifyListeners();
     });
-    _auto = Timer.periodic(const Duration(minutes: 3), (_) => refresh());   // tryb LIVE
+    _startAuto();
     await refresh();
+  }
+
+  /// Tryb LIVE: odświeżanie co 3 minuty, ale tylko gdy aplikacja jest na ekranie. Wcześniej timer działał też
+  /// w tle (GPS + pobieranie co 3 min przy zminimalizowanej aplikacji) - w tle pracuje WorkManager co 15 min.
+  void _startAuto() {
+    _auto?.cancel();
+    _auto = Timer.periodic(const Duration(minutes: 3), (_) => refresh());
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed) {
+      _startAuto();
+      if (DateTime.now().difference(_lastRefresh) > const Duration(minutes: 1)) refresh();
+    } else if (state == AppLifecycleState.paused || state == AppLifecycleState.hidden) {
+      _auto?.cancel();
+      _auto = null;
+    }
   }
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _toastTimer?.cancel();
     _tick?.cancel();
     _auto?.cancel();
+    theme.dispose();
     super.dispose();
   }
 
-  Future<void> refresh() async {
+  /// Jedno odświeżanie naraz: timer, gest "pociągnij" i powrót do aplikacji nie dublują zapytań.
+  Future<void> refresh() => _inFlight ??= _refresh().whenComplete(() => _inFlight = null);
+
+  Future<void> _refresh() async {
+    _lastRefresh = DateTime.now();
     error = null;
     await _locate();
     if (settings.feedUrl.trim().isEmpty) settings.feedUrl = defaultFeedUrl;
     try {
+      final prev = feed;
       feed = await FeedService.fetch(settings.feedUrl);
-      await _detectNew();
+      if (!identical(prev, feed)) await _detectNew();   // 304 = ten sam feed, nic nowego
+    } on FormatException catch (e) {
+      error = '${e.message} (pokazuję ostatnie znane dane)';
     } catch (_) {
       error = 'Nie udało się pobrać danych (pokazuję ostatnie znane)';
     }
@@ -187,7 +224,7 @@ class AppState extends ChangeNotifier {
     newOnes.sort((a, b) => b.severity.compareTo(a.severity));
     toast = newOnes.first;
     toastCount = newOnes.length;
-    HapticFeedback.mediumImpact();
+    if (isAndroid) HapticFeedback.mediumImpact();
     _toastTimer?.cancel();
     _toastTimer = Timer(const Duration(seconds: 8), dismissToast);
   }
@@ -212,6 +249,7 @@ class AppState extends ChangeNotifier {
   }
 
   Future<void> save() async {
+    theme.value = settings.theme;
     await Store.saveSettings(settings);
     notifyListeners();
   }
@@ -314,10 +352,9 @@ class _WatchAppState extends State<WatchApp> {
   }
 
   @override
-  Widget build(BuildContext context) => ListenableBuilder(
-        listenable: st,
-        builder: (context, _) {
-          final t = st.settings.theme;
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(
+        valueListenable: st.theme,
+        builder: (context, t, _) {
           return CupertinoApp(
             title: 'WatchPL',
             debugShowCheckedModeBanner: false,
@@ -481,8 +518,11 @@ class _PulseDotState extends State<_PulseDot> with TickerProviderStateMixin {
     );
   }
 
+  // RepaintBoundary: animacja przerysowuje tylko własną kropkę, a nie całą warstwę mapy z kafelkami
+  // (bez tego każda pulsująca kropka wymuszała odmalowanie mapy 60 razy na sekundę).
   @override
-  Widget build(BuildContext context) => SizedBox(
+  Widget build(BuildContext context) => RepaintBoundary(
+        child: SizedBox(
         width: widget.box, height: widget.box,
         child: AnimatedBuilder(
           animation: Listenable.merge([_c, _n]),
@@ -498,6 +538,7 @@ class _PulseDotState extends State<_PulseDot> with TickerProviderStateMixin {
               ),
             ),
           ]),
+        ),
         ),
       );
 }
@@ -1847,14 +1888,21 @@ class SettingsTab extends StatelessWidget {
                   section(
                     context,
                     header: const Text('UPRAWNIENIA'),
-                    footer: const Text('Alerty o punktach (dom, praca) działają bez lokalizacji. Dla alertów wokół Ciebie w tle ustaw lokalizację „Zawsze" w ustawieniach systemu.'),
+                    footer: Text(isAndroid
+                        ? 'Alerty o punktach (dom, praca) działają bez lokalizacji. Dla alertów wokół Ciebie w tle ustaw lokalizację „Zawsze" w ustawieniach systemu.'
+                        : 'Wersja na komputer: alerty sprawdzane co 3 minuty, gdy aplikacja jest otwarta (bez pracy w tle). '
+                            'Lokalizacja zależy od usług systemu; punkty (dom, praca) działają zawsze.'),
                     [
                       CupertinoListTile(
                         title: const Text('Lokalizacja'),
                         trailing: const CupertinoListTileChevron(),
                         onTap: () async {
-                          await Geolocator.requestPermission();
-                          await Geolocator.openAppSettings();
+                          try {
+                            await Geolocator.requestPermission();
+                            await Geolocator.openAppSettings();
+                          } catch (_) {
+                            if (context.mounted) flash(context, 'Lokalizacja niedostępna na tym urządzeniu.');
+                          }
                         },
                       ),
                       CupertinoListTile(
@@ -1865,7 +1913,14 @@ class SettingsTab extends StatelessWidget {
                       CupertinoListTile(
                         title: const Text('Sprawdź teraz i powiadom'),
                         trailing: const CupertinoListTileChevron(),
-                        onTap: () => checkAndNotify(),
+                        onTap: () async {
+                          try {
+                            final n = await checkAndNotify();
+                            if (context.mounted) flash(context, n == 0 ? 'Brak nowych alertów' : 'Nowe alerty: $n');
+                          } catch (_) {
+                            if (context.mounted) flash(context, 'Nie udało się pobrać danych');
+                          }
+                        },
                       ),
                     ],
                   ),
@@ -1890,23 +1945,47 @@ class _UrlField extends StatefulWidget {
 class _UrlFieldState extends State<_UrlField> {
   late final TextEditingController _c = TextEditingController(text: widget.st.settings.feedUrl);
 
+  String? _err;
+  bool _disposing = false;
+
+  void _show(String? err) {
+    if (mounted && !_disposing) setState(() => _err = err);
+  }
+
   void _commit() {
     final v = _c.text.trim();
     if (v == widget.st.settings.feedUrl) return;
-    widget.st.settings.feedUrl = v;
+    try {
+      checkedFeedUri(v.isEmpty ? defaultFeedUrl : v);
+    } on FormatException catch (e) {
+      _show(e.message);
+      return;   // zły adres nie nadpisuje działającego
+    }
+    _show(null);
+    widget.st.settings.feedUrl = v.isEmpty ? defaultFeedUrl : v;
     widget.st.save();
     widget.st.refresh();
   }
 
   @override
   void dispose() {
+    _disposing = true;
     _commit();
     _c.dispose();
     super.dispose();
   }
 
   @override
-  Widget build(BuildContext context) => CupertinoTextField(
+  Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        _field(context),
+        if (_err != null)
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Text(_err!, style: TextStyle(fontSize: 12, color: cRed.resolveFrom(context))),
+          ),
+      ]);
+
+  Widget _field(BuildContext context) => CupertinoTextField(
         controller: _c,
         placeholder: 'https://raw.githubusercontent.com/UŻYTKOWNIK/REPO/data/feed.json',
         keyboardType: TextInputType.url,

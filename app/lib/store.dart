@@ -7,7 +7,12 @@ class Store {
   static Future<Settings> loadSettings() async {
     final p = await SharedPreferences.getInstance();
     final raw = p.getString('settings');
-    return raw == null ? Settings() : Settings.fromJson(jsonDecode(raw));
+    if (raw == null) return Settings();
+    try {
+      return Settings.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+    } catch (_) {
+      return Settings();   // uszkodzone ustawienia: start z domyślnymi zamiast awarii przy uruchomieniu
+    }
   }
 
   static Future<void> saveSettings(Settings s) async {
@@ -24,8 +29,12 @@ class Store {
     final p = await SharedPreferences.getInstance();
     final raw = p.getString('lastPos');
     if (raw == null) return null;
-    final l = jsonDecode(raw) as List;
-    return LatLon((l[0] as num).toDouble(), (l[1] as num).toDouble());
+    try {
+      final l = jsonDecode(raw) as List;
+      return LatLon((l[0] as num).toDouble(), (l[1] as num).toDouble());
+    } catch (_) {
+      return null;
+    }
   }
 
   static Future<void> saveFeedCache(String json) async =>
@@ -33,6 +42,22 @@ class Store {
 
   static Future<String?> loadFeedCache() async =>
       (await SharedPreferences.getInstance()).getString('feedCache');
+
+  /// ETag ostatnio pobranego feedu - powiązany z adresem, żeby zmiana źródła nie dawała fałszywego 304.
+  static Future<String?> loadFeedEtag(String url) async {
+    final p = await SharedPreferences.getInstance();
+    return p.getString('feedEtagUrl') == url ? p.getString('feedEtag') : null;
+  }
+
+  static Future<void> saveFeedEtag(String url, String? etag) async {
+    final p = await SharedPreferences.getInstance();
+    if (etag == null || etag.isEmpty) {
+      await p.remove('feedEtag');
+      return;
+    }
+    await p.setString('feedEtagUrl', url);
+    await p.setString('feedEtag', etag);
+  }
 
   /// Zdarzenia już widziane w aplikacji (do wykrywania NOWYCH na mapie).
   static Future<Set<String>> loadSeen() async =>

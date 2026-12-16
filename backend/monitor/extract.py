@@ -146,7 +146,13 @@ def llm_extract(items: list[RawItem], gaz: Gazetteer, client, model: str, now: d
             model=model, max_tokens=2000, system=SYSTEM.replace("{today}", now.date().isoformat()),
             messages=[{"role": "user", "content": json.dumps(payload, ensure_ascii=False)}],
         )
-        data = json.loads(_strip_fences(resp.content[0].text))
+        try:
+            data = json.loads(_strip_fences(resp.content[0].text))
+        except (ValueError, IndexError, AttributeError):
+            # jedna nieczytelna odpowiedź nie może wyrzucić wyników pozostałych paczek: ta paczka idzie regułami
+            print(f"[extract] paczka {start // 20}: niepoprawny JSON, reguły zamiast modelu", file=sys.stderr)
+            claims += [c for it in batch for c in rule_extract(it, gaz)]
+            continue
         for row in data if isinstance(data, list) else []:
             try:
                 it = batch[int(row["i"])]

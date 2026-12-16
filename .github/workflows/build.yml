@@ -1,0 +1,181 @@
+name: build
+# Buduje aplikację na trzy platformy: Android (.apk), Windows (instalator .exe + wersja przenośna .zip)
+# i Linux (.AppImage). Tag v* (np. v0.2.0) dodatkowo publikuje wydanie z tymi plikami.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ["v*"]
+    paths: ["app/**", "tools/**", ".github/workflows/build.yml"]
+  pull_request:
+    paths: ["app/**", "tools/**", ".github/workflows/build.yml"]
+
+permissions:
+  contents: read          # zapis tylko w zadaniu "release" (i tylko dla tagów)
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+# Akcje przypięte do commitów (tag można przesunąć, commit nie); komentarz = wersja.
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880   # v6
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc   # v2
+        with:
+          channel: stable
+          cache: true
+      - name: Wersja
+        id: ver
+        run: |
+          echo "v=$(sed -n 's/^version: *\([^+]*\).*/\1/p' pubspec.yaml)" >> "$GITHUB_OUTPUT"
+      - name: Szkielet Androida (lib/ i pubspec.yaml zostają nasze)
+        run: |
+          cp -r lib /tmp/lib_backup && cp pubspec.yaml /tmp/pubspec_backup.yaml
+          flutter create --platforms=android --org pl.watchpl --project-name watchpl .
+          rm -rf lib test && cp -r /tmp/lib_backup lib && cp /tmp/pubspec_backup.yaml pubspec.yaml
+      - name: Klucz podpisu wydania (opcjonalny, z sekretów)
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KS_B64" ]; then
+            echo "::warning::Brak sekretu ANDROID_KEYSTORE_BASE64 - APK podpisany kluczem debug (każdy build innym)."
+            exit 0
+          fi
+          echo "$KS_B64" | base64 -d > android/app/release.jks
+          {
+            echo "storeFile=app/release.jks"
+            echo "storePassword=$KS_PASS"
+            echo "keyAlias=$KEY_ALIAS"
+            echo "keyPassword=${KEY_PASS:-$KS_PASS}"
+          } > android/key.properties
+      - run: pip install --quiet pillow
+      - name: Uprawnienia, desugaring, podpis, ikona
+        run: python3 ../tools/patch_android.py
+      - run: flutter pub get
+      - name: Analiza statyczna
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - run: flutter build apk --release
+      - name: Nazwa pliku
+        run: |
+          mkdir -p ../dist
+          cp build/app/outputs/flutter-apk/app-release.apk "../dist/WatchPL-${{ steps.ver.outputs.v }}.apk"
+          rm -f android/app/release.jks android/key.properties
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7
+        with:
+          name: watchpl-android
+          path: dist/*.apk
+          if-no-files-found: error
+
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: app
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc   # v2
+        with:
+          channel: stable
+          cache: true
+      - name: Wersja
+        id: ver
+        run: |
+          echo "v=$(sed -n 's/^version: *\([^+]*\).*/\1/p' pubspec.yaml)" >> "$GITHUB_OUTPUT"
+      - name: Szkielet Windows
+        run: |
+          cp -r lib ../lib_backup && cp pubspec.yaml ../pubspec_backup.yaml
+          flutter create --platforms=windows --org pl.watchpl --project-name watchpl .
+          rm -rf lib test && cp -r ../lib_backup lib && cp ../pubspec_backup.yaml pubspec.yaml
+      - run: python -m pip install --quiet pillow
+      - name: Tytuł okna, rozmiar, ikona
+        run: python ../tools/patch_desktop.py
+      - run: flutter pub get
+      - run: flutter build windows --release
+      - name: Instalator (Inno Setup) i wersja przenośna
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress | Out-Null }
+          $src = (Resolve-Path "build\windows\x64\runner\Release").Path
+          $out = New-Item -ItemType Directory -Force -Path "..\dist"
+          $ico = (Resolve-Path "windows\runner\resources\app_icon.ico").Path
+          & $iscc /Q "/DAppVersion=${{ steps.ver.outputs.v }}" "/DSourceDir=$src" "/DOutDir=$($out.FullName)" "/DIconFile=$ico" ..\tools\windows\watchpl.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Compress-Archive -Path "$src\*" -DestinationPath "$($out.FullName)\WatchPL-${{ steps.ver.outputs.v }}-windows-portable.zip"
+          Get-ChildItem $out
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7
+        with:
+          name: watchpl-windows
+          path: dist/*
+          if-no-files-found: error
+
+  linux:
+    # 22.04 (starsze glibc): AppImage zbudowany tutaj uruchomi się też na starszych dystrybucjach
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7
+      - name: Zależności systemowe
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libstdc++-12-dev file
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc   # v2
+        with:
+          channel: stable
+          cache: true
+      - name: Wersja
+        id: ver
+        run: |
+          echo "v=$(sed -n 's/^version: *\([^+]*\).*/\1/p' pubspec.yaml)" >> "$GITHUB_OUTPUT"
+      - name: Szkielet Linuksa
+        run: |
+          cp -r lib /tmp/lib_backup && cp pubspec.yaml /tmp/pubspec_backup.yaml
+          flutter create --platforms=linux --org pl.watchpl --project-name watchpl .
+          rm -rf lib test && cp -r /tmp/lib_backup lib && cp /tmp/pubspec_backup.yaml pubspec.yaml
+      - run: pip install --quiet pillow
+      - name: Tytuł okna, rozmiar
+        run: python3 ../tools/patch_desktop.py
+      - run: flutter pub get
+      - run: flutter build linux --release
+      - name: AppImage
+        run: ../tools/linux/build_appimage.sh "${{ steps.ver.outputs.v }}" ../dist
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7
+        with:
+          name: watchpl-linux
+          path: dist/*.AppImage
+          if-no-files-found: error
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [android, windows, linux]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333   # v8
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5   # v3
+        with:
+          files: dist/*
+          generate_release_notes: true
