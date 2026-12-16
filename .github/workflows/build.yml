@@ -1,5 +1,5 @@
 name: build
-# Buduje aplikację na trzy platformy: Android (.apk), Windows (instalator .exe + wersja przenośna .zip)
+# Buduje aplikację na trzy platformy: Android (.apk), Windows (przenośny .exe bez instalacji + .zip)
 # i Linux (.AppImage). Tag v* (np. v0.2.0) dodatkowo publikuje wydanie z tymi plikami.
 on:
   workflow_dispatch:
@@ -68,7 +68,14 @@ jobs:
       - run: flutter pub get
       - name: Analiza statyczna
         run: flutter analyze --no-fatal-infos --no-fatal-warnings
-      - run: flutter build apk --release
+      - name: flutter build apk
+        run: |
+          set -o pipefail
+          if ! flutter build apk --release 2>&1 | tee ../build-android.log; then
+            # przyczyna błędu jako adnotacja (widoczna w podsumowaniu, bez otwierania logów)
+            echo "::error title=flutter build apk::$(grep -iE 'error|failed|what went wrong|exception' ../build-android.log | tail -25 | sed ':a;N;$!ba;s/%/%25/g;s/\n/%0A/g')"
+            exit 1
+          fi
       - name: Nazwa pliku
         run: |
           mkdir -p ../dist
@@ -107,17 +114,37 @@ jobs:
         run: python ../tools/patch_desktop.py
       - run: flutter pub get
       - run: flutter build windows --release
-      - name: Instalator (Inno Setup) i wersja przenośna
+      - name: Wersja przenośna (jeden plik .exe i .zip)
         shell: pwsh
         run: |
-          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
-          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress | Out-Null }
+          # Jeden plik: archiwum 7z z modułem 7zS2.sfx (oficjalny 7-Zip). Przy starcie rozpakowuje aplikację
+          # do katalogu tymczasowego, uruchamia watchpl.exe, a po zamknięciu sprząta.
+          $ErrorActionPreference = "Stop"
+          trap { Write-Output "::error title=portable exe::$($_.Exception.Message) @ linia $($_.InvocationInfo.ScriptLineNumber)"; exit 1 }
+          $v = "26.06"; $vn = $v -replace '\.', ''
           $src = (Resolve-Path "build\windows\x64\runner\Release").Path
-          $out = New-Item -ItemType Directory -Force -Path "..\dist"
-          $ico = (Resolve-Path "windows\runner\resources\app_icon.ico").Path
-          & $iscc /Q "/DAppVersion=${{ steps.ver.outputs.v }}" "/DSourceDir=$src" "/DOutDir=$($out.FullName)" "/DIconFile=$ico" ..\tools\windows\watchpl.iss
+          $out = (New-Item -ItemType Directory -Force -Path "..\dist").FullName
+          $tmp = (New-Item -ItemType Directory -Force -Path "$env:RUNNER_TEMP\sfx").FullName
+          # Moduł 7zS2.sfx jest w LZMA SDK (lzma*.7z) - w paczce "extra" go nie ma; szukamy w obu.
+          foreach ($pkg in @("lzma$vn.7z", "7z$vn-extra.7z")) {
+            try {
+              Invoke-WebRequest "https://github.com/ip7z/7zip/releases/download/$v/$pkg" -OutFile "$tmp\$pkg"
+              & 7z x "$tmp\$pkg" "-o$tmp\x_$pkg" -y | Out-Null
+            } catch { Write-Output "pominięto $pkg ($($_.Exception.Message))" }
+          }
+          $sfx = Get-ChildItem "$tmp" -Recurse -Filter 7zS2.sfx | Sort-Object { $_.FullName.Length } | Select-Object -First 1
+          if (-not $sfx) {
+            $all = (Get-ChildItem "$tmp" -Recurse -Filter *.sfx | ForEach-Object { $_.FullName.Substring($tmp.Length) }) -join ", "
+            throw "Nie znaleziono 7zS2.sfx (pliki .sfx: $all)"
+          }
+          Copy-Item $sfx.FullName "$tmp\7zS2.sfx"
+          & 7z a -t7z -mx=7 "$tmp\app.7z" "$src\*" | Out-Null
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          Compress-Archive -Path "$src\*" -DestinationPath "$($out.FullName)\WatchPL-${{ steps.ver.outputs.v }}-windows-portable.zip"
+          $exe = "$out\WatchPL-${{ steps.ver.outputs.v }}-portable.exe"
+          $fs = [IO.File]::Create($exe)
+          foreach ($part in @("$tmp\7zS2.sfx", "$tmp\app.7z")) { $b = [IO.File]::ReadAllBytes($part); $fs.Write($b, 0, $b.Length) }
+          $fs.Close()
+          Compress-Archive -Path "$src\*" -DestinationPath "$out\WatchPL-${{ steps.ver.outputs.v }}-windows-portable.zip"
           Get-ChildItem $out
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7
         with:
