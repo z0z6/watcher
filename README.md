@@ -51,7 +51,7 @@ trafiają na listę, ale nie na mapę.
    regułowa, mniej dokładna dla wiadomości), `NTFY_PREFIX` (opcjonalnie).
 3. *Actions -> feed -> Run workflow*: najpierw `probe = 1`, potem `demo = 1` (dane demonstracyjne).
 4. *Actions -> build -> Run workflow* (albo tag `v0.2.0`, który publikuje wydanie): artefakty `watchpl-android` (.apk),
-   `watchpl-windows` (instalator `WatchPL-…-setup.exe` i wersja przenośna `.zip`), `watchpl-linux` (`.AppImage`).
+   `watchpl-windows` (przenośny `WatchPL-…-portable.exe` bez instalacji i to samo jako `.zip`), `watchpl-linux` (`.AppImage`).
 5. Adres feedu jest wpisany na stałe w `app/lib/models.dart` (`defaultFeedUrl`) - zmień go na własne repozytorium
    przed budowaniem. Można go też nadpisać w Ustawienia -> Źródło danych. Najpierw otwórz ten adres w przeglądarce telefonu - ma pokazać JSON. Repozytorium musi być publiczne.
 6. Zakładka Miejsca: dodaj dom i pracę.
@@ -60,8 +60,8 @@ trafiają na listę, ale nie na mapę.
 Ten sam kod Fluttera budowany jako aplikacja desktopowa. Różnice względem Androida: brak pracy w tle (WorkManager jest
 tylko na Androidzie) - alerty są sprawdzane co 3 minuty, gdy okno jest otwarte; powiadomienia systemowe działają na
 Linuksie (D-Bus), na Windows zostają banery w aplikacji. Lokalizacja: Windows - usługa lokalizacji systemu, Linux -
-GeoClue (jeśli brak, działają tylko punkty z zakładki Miejsca). Instalator Windows nie wymaga uprawnień administratora;
-pliki nie są podpisane certyfikatem, więc SmartScreen pokaże ostrzeżenie (Więcej informacji -> Uruchom mimo to).
+GeoClue (jeśli brak, działają tylko punkty z zakładki Miejsca). Windows: jeden plik `WatchPL-…-portable.exe`, bez instalacji
+(przy starcie rozpakowuje się do katalogu tymczasowego, ustawienia zapisuje w profilu użytkownika); pliki nie są podpisane certyfikatem, więc SmartScreen pokaże ostrzeżenie (Więcej informacji -> Uruchom mimo to).
 AppImage: `chmod +x WatchPL-*.AppImage` i uruchom.
 
 ## Podpis APK (aktualizacje bez odinstalowania)

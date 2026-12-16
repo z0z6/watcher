@@ -1,5 +1,5 @@
 name: build
-# Buduje aplikację na trzy platformy: Android (.apk), Windows (instalator .exe + wersja przenośna .zip)
+# Buduje aplikację na trzy platformy: Android (.apk), Windows (przenośny .exe bez instalacji + .zip)
 # i Linux (.AppImage). Tag v* (np. v0.2.0) dodatkowo publikuje wydanie z tymi plikami.
 on:
   workflow_dispatch:
@@ -107,17 +107,26 @@ jobs:
         run: python ../tools/patch_desktop.py
       - run: flutter pub get
       - run: flutter build windows --release
-      - name: Instalator (Inno Setup) i wersja przenośna
+      - name: Wersja przenośna (jeden plik .exe i .zip)
         shell: pwsh
         run: |
-          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
-          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress | Out-Null }
+          # Jeden plik: archiwum 7z z modułem 7zS2.sfx (oficjalny 7-Zip). Przy starcie rozpakowuje aplikację
+          # do katalogu tymczasowego, uruchamia watchpl.exe, a po zamknięciu sprząta.
+          $ErrorActionPreference = "Stop"
+          $v = "26.06"; $vn = $v -replace '\.', ''
           $src = (Resolve-Path "build\windows\x64\runner\Release").Path
-          $out = New-Item -ItemType Directory -Force -Path "..\dist"
-          $ico = (Resolve-Path "windows\runner\resources\app_icon.ico").Path
-          & $iscc /Q "/DAppVersion=${{ steps.ver.outputs.v }}" "/DSourceDir=$src" "/DOutDir=$($out.FullName)" "/DIconFile=$ico" ..\tools\windows\watchpl.iss
+          $out = (New-Item -ItemType Directory -Force -Path "..\dist").FullName
+          $tmp = (New-Item -ItemType Directory -Force -Path "$env:RUNNER_TEMP\sfx").FullName
+          Invoke-WebRequest "https://github.com/ip7z/7zip/releases/download/$v/7z$vn-extra.7z" -OutFile "$tmp\extra.7z"
+          & 7z e "$tmp\extra.7z" 7zS2.sfx "-o$tmp" -y | Out-Null
+          if (-not (Test-Path "$tmp\7zS2.sfx")) { throw "Brak 7zS2.sfx w 7z$vn-extra.7z" }
+          & 7z a -t7z -mx=7 "$tmp\app.7z" "$src\*" | Out-Null
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          Compress-Archive -Path "$src\*" -DestinationPath "$($out.FullName)\WatchPL-${{ steps.ver.outputs.v }}-windows-portable.zip"
+          $exe = "$out\WatchPL-${{ steps.ver.outputs.v }}-portable.exe"
+          $fs = [IO.File]::Create($exe)
+          foreach ($part in @("$tmp\7zS2.sfx", "$tmp\app.7z")) { $b = [IO.File]::ReadAllBytes($part); $fs.Write($b, 0, $b.Length) }
+          $fs.Close()
+          Compress-Archive -Path "$src\*" -DestinationPath "$out\WatchPL-${{ steps.ver.outputs.v }}-windows-portable.zip"
           Get-ChildItem $out
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7
         with:
