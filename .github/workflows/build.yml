@@ -125,12 +125,19 @@ jobs:
           $src = (Resolve-Path "build\windows\x64\runner\Release").Path
           $out = (New-Item -ItemType Directory -Force -Path "..\dist").FullName
           $tmp = (New-Item -ItemType Directory -Force -Path "$env:RUNNER_TEMP\sfx").FullName
-          Invoke-WebRequest "https://github.com/ip7z/7zip/releases/download/$v/7z$vn-extra.7z" -OutFile "$tmp\extra.7z"
-          & 7z e "$tmp\extra.7z" 7zS2.sfx "-o$tmp" -y | Out-Null
-          if (-not (Test-Path "$tmp\7zS2.sfx")) {
-            $list = (& 7z l "$tmp\extra.7z" | Select-String "sfx") -join " | "
-            throw "Brak 7zS2.sfx w 7z$vn-extra.7z; pliki sfx: $list"
+          # Moduł 7zS2.sfx jest w LZMA SDK (lzma*.7z) - w paczce "extra" go nie ma; szukamy w obu.
+          foreach ($pkg in @("lzma$vn.7z", "7z$vn-extra.7z")) {
+            try {
+              Invoke-WebRequest "https://github.com/ip7z/7zip/releases/download/$v/$pkg" -OutFile "$tmp\$pkg"
+              & 7z x "$tmp\$pkg" "-o$tmp\x_$pkg" -y | Out-Null
+            } catch { Write-Output "pominięto $pkg ($($_.Exception.Message))" }
           }
+          $sfx = Get-ChildItem "$tmp" -Recurse -Filter 7zS2.sfx | Sort-Object { $_.FullName.Length } | Select-Object -First 1
+          if (-not $sfx) {
+            $all = (Get-ChildItem "$tmp" -Recurse -Filter *.sfx | ForEach-Object { $_.FullName.Substring($tmp.Length) }) -join ", "
+            throw "Nie znaleziono 7zS2.sfx (pliki .sfx: $all)"
+          }
+          Copy-Item $sfx.FullName "$tmp\7zS2.sfx"
           & 7z a -t7z -mx=7 "$tmp\app.7z" "$src\*" | Out-Null
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           $exe = "$out\WatchPL-${{ steps.ver.outputs.v }}-portable.exe"
