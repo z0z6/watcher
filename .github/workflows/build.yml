@@ -68,7 +68,14 @@ jobs:
       - run: flutter pub get
       - name: Analiza statyczna
         run: flutter analyze --no-fatal-infos --no-fatal-warnings
-      - run: flutter build apk --release
+      - name: flutter build apk
+        run: |
+          set -o pipefail
+          if ! flutter build apk --release 2>&1 | tee ../build-android.log; then
+            # przyczyna błędu jako adnotacja (widoczna w podsumowaniu, bez otwierania logów)
+            echo "::error title=flutter build apk::$(grep -iE 'error|failed|what went wrong|exception' ../build-android.log | tail -25 | sed ':a;N;$!ba;s/%/%25/g;s/\n/%0A/g')"
+            exit 1
+          fi
       - name: Nazwa pliku
         run: |
           mkdir -p ../dist
@@ -113,13 +120,17 @@ jobs:
           # Jeden plik: archiwum 7z z modułem 7zS2.sfx (oficjalny 7-Zip). Przy starcie rozpakowuje aplikację
           # do katalogu tymczasowego, uruchamia watchpl.exe, a po zamknięciu sprząta.
           $ErrorActionPreference = "Stop"
+          trap { Write-Output "::error title=portable exe::$($_.Exception.Message) @ linia $($_.InvocationInfo.ScriptLineNumber)"; exit 1 }
           $v = "26.06"; $vn = $v -replace '\.', ''
           $src = (Resolve-Path "build\windows\x64\runner\Release").Path
           $out = (New-Item -ItemType Directory -Force -Path "..\dist").FullName
           $tmp = (New-Item -ItemType Directory -Force -Path "$env:RUNNER_TEMP\sfx").FullName
           Invoke-WebRequest "https://github.com/ip7z/7zip/releases/download/$v/7z$vn-extra.7z" -OutFile "$tmp\extra.7z"
           & 7z e "$tmp\extra.7z" 7zS2.sfx "-o$tmp" -y | Out-Null
-          if (-not (Test-Path "$tmp\7zS2.sfx")) { throw "Brak 7zS2.sfx w 7z$vn-extra.7z" }
+          if (-not (Test-Path "$tmp\7zS2.sfx")) {
+            $list = (& 7z l "$tmp\extra.7z" | Select-String "sfx") -join " | "
+            throw "Brak 7zS2.sfx w 7z$vn-extra.7z; pliki sfx: $list"
+          }
           & 7z a -t7z -mx=7 "$tmp\app.7z" "$src\*" | Out-Null
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           $exe = "$out\WatchPL-${{ steps.ver.outputs.v }}-portable.exe"
